@@ -1,0 +1,34 @@
+dataset:
+  name: sarvamai/vagartha
+  split: train
+  cache_dir: null
+
+audit:
+  batch_size: 1000
+  report_path: reports/data_quality_report.md
+  json_path: reports/data_quality_report.json
+  sample_size: 3
+
+eda:
+  batch_size: 1000
+  token_limit: 50
+  markdown_path: reports/eda_report.md
+  json_path: reports/eda_report.json
+  dashboard_path: reports/eda_dashboard.html
+
+rag:
+  embedding_model: intfloat/multilingual-e5-small
+  index_dir: data/semantic_search
+  record_batch_size: 64
+  embedding_batch_size: 32
+
+assistant:
+  minimum_similarity: 0.30
+  llm:
+    base_url: https://api.openai.com/v1
+    model: gpt-4o-mini
+    timeout_seconds: 60
+
+logging:
+  level: INFO
+  file: logs/vagartha_ai.log

@@ -1,0 +1,68 @@
+manual_review_note: >-
+  The candidate records were inspected in the Vāgartha train split. Queries were
+  written from the reviewed verse/explanation content; relevant_record_ids are
+  manually judged against this deliberately small candidate pool. English queries
+  test paraphrase-style matching. Sanskrit queries are exact or near-exact verse
+  lookups and do not establish free-form Sanskrit semantic competence.
+candidate_record_ids:
+  - 198429
+  - 204010
+  - 142513
+  - 11706
+  - 80022
+  - 120959
+  - 209543
+  - 131059
+  - 37714
+  - 44846
+  - 110020
+  - 158955
+queries:
+  - id: en-faith-knowledge-peace
+    language: en
+    text: How do faith and control of the senses help someone attain spiritual knowledge and peace?
+    relevant_record_ids: [198429]
+  - id: en-kingless-country
+    language: en
+    text: What happens to a country's public life when it has no king?
+    relevant_record_ids: [204010]
+  - id: en-ascetic-diets
+    language: en
+    text: Which austerities involve fasting or living on air and fruit?
+    relevant_record_ids: [142513]
+  - id: en-shiva-devotee-anger
+    language: en
+    text: Which Shiva devotee is advised to restrain his anger?
+    relevant_record_ids: [11706]
+  - id: en-knower-brahman
+    language: en
+    text: What does the passage say about whether the knower is distinct from Brahman?
+    relevant_record_ids: [80022]
+  - id: en-purifying-sight
+    language: en
+    text: How can seeing a revered visitor make the speaker feel purified?
+    relevant_record_ids: [120959]
+  - id: en-valis-pursuit
+    language: en
+    text: Where did Sugriva seek refuge while being pursued by Vali, and who advised him?
+    relevant_record_ids: [209543]
+  - id: sa-faith-knowledge
+    language: sa
+    text: श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः
+    relevant_record_ids: [198429]
+  - id: sa-restrain-anger
+    language: sa
+    text: न क्रोधं कर्तुमर्हसि बलिपुत्रोऽसि
+    relevant_record_ids: [11706]
+  - id: sa-ascetic-austerities
+    language: sa
+    text: कश्चित्तपस्वी विप्रश्च निराहारी
+    relevant_record_ids: [142513]
+  - id: sa-purifying-sight
+    language: sa
+    text: त्वदालोकनमात्रेण पवित्रोऽस्मि
+    relevant_record_ids: [120959]
+  - id: sa-knower-brahman
+    language: sa
+    text: ज्ञातुरन्यस्य चाभावाद्यो वेदेत्युच्यते कथम्
+    relevant_record_ids: [80022]

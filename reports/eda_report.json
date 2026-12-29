@@ -1,0 +1,3506 @@
+{
+  "dataset": "sarvamai/vagartha",
+  "split": "train",
+  "total_records": 217959,
+  "unique_sources": 530,
+  "missing_values": {
+    "source": {
+      "null": 0,
+      "blank": 0
+    },
+    "shloka": {
+      "null": 0,
+      "blank": 0
+    },
+    "explanation": {
+      "null": 0,
+      "blank": 0
+    }
+  },
+  "duplicate_records": 0,
+  "duplicate_groups": 0,
+  "shloka_length": {
+    "count": 217959,
+    "unit": "Unicode code points",
+    "mean": 91.32,
+    "median": 85.0,
+    "min": 2,
+    "max": 5294,
+    "percentiles": {
+      "p25": 80.0,
+      "p50": 85.0,
+      "p75": 91.0,
+      "p90": 108.0,
+      "p95": 135.0,
+      "p99": 213.0
+    },
+    "histogram": [
+      {
+        "start": 2.0,
+        "end": 134.32,
+        "count": 207054
+      },
+      {
+        "start": 134.32,
+        "end": 266.65,
+        "count": 9970
+      },
+      {
+        "start": 266.65,
+        "end": 398.97,
+        "count": 668
+      },
+      {
+        "start": 398.97,
+        "end": 531.3,
+        "count": 175
+      },
+      {
+        "start": 531.3,
+        "end": 663.62,
+        "count": 46
+      },
+      {
+        "start": 663.62,
+        "end": 795.95,
+        "count": 20
+      },
+      {
+        "start": 795.95,
+        "end": 928.27,
+        "count": 7
+      },
+      {
+        "start": 928.27,
+        "end": 1060.6,
+        "count": 3
+      },
+      {
+        "start": 1060.6,
+        "end": 1192.92,
+        "count": 7
+      },
+      {
+        "start": 1192.92,
+        "end": 1325.25,
+        "count": 1
+      },
+      {
+        "start": 1325.25,
+        "end": 1457.57,
+        "count": 0
+      },
+      {
+        "start": 1457.57,
+        "end": 1589.9,
+        "count": 1
+      },
+      {
+        "start": 1589.9,
+        "end": 1722.22,
+        "count": 1
+      },
+      {
+        "start": 1722.22,
+        "end": 1854.55,
+        "count": 0
+      },
+      {
+        "start": 1854.55,
+        "end": 1986.87,
+        "count": 0
+      },
+      {
+        "start": 1986.87,
+        "end": 2119.2,
+        "count": 2
+      },
+      {
+        "start": 2119.2,
+        "end": 2251.52,
+        "count": 0
+      },
+      {
+        "start": 2251.52,
+        "end": 2383.85,
+        "count": 1
+      },
+      {
+        "start": 2383.85,
+        "end": 2516.17,
+        "count": 0
+      },
+      {
+        "start": 2516.17,
+        "end": 2648.5,
+        "count": 1
+      },
+      {
+        "start": 2648.5,
+        "end": 2780.82,
+        "count": 1
+      },
+      {
+        "start": 2780.82,
+        "end": 2913.15,
+        "count": 0
+      },
+      {
+        "start": 2913.15,
+        "end": 3045.47,
+        "count": 0
+      },
+      {
+        "start": 3045.47,
+        "end": 3177.8,
+        "count": 0
+      },
+      {
+        "start": 3177.8,
+        "end": 3310.12,
+        "count": 0
+      },
+      {
+        "start": 3310.12,
+        "end": 3442.45,
+        "count": 0
+      },
+      {
+        "start": 3442.45,
+        "end": 3574.77,
+        "count": 0
+      },
+      {
+        "start": 3574.77,
+        "end": 3707.1,
+        "count": 0
+      },
+      {
+        "start": 3707.1,
+        "end": 3839.42,
+        "count": 0
+      },
+      {
+        "start": 3839.42,
+        "end": 3971.75,
+        "count": 0
+      },
+      {
+        "start": 3971.75,
+        "end": 4104.07,
+        "count": 0
+      },
+      {
+        "start": 4104.07,
+        "end": 4236.4,
+        "count": 0
+      },
+      {
+        "start": 4236.4,
+        "end": 4368.72,
+        "count": 0
+      },
+      {
+        "start": 4368.72,
+        "end": 4501.05,
+        "count": 0
+      },
+      {
+        "start": 4501.05,
+        "end": 4633.38,
+        "count": 0
+      },
+      {
+        "start": 4633.38,
+        "end": 4765.7,
+        "count": 0
+      },
+      {
+        "start": 4765.7,
+        "end": 4898.02,
+        "count": 0
+      },
+      {
+        "start": 4898.02,
+        "end": 5030.35,
+        "count": 0
+      },
+      {
+        "start": 5030.35,
+        "end": 5162.67,
+        "count": 0
+      },
+      {
+        "start": 5162.67,
+        "end": 5295.0,
+        "count": 1
+      }
+    ]
+  },
+  "explanation_length": {
+    "count": 217959,
+    "unit": "Unicode code points",
+    "mean": 4040.52,
+    "median": 3972.0,
+    "min": 783,
+    "max": 18679,
+    "percentiles": {
+      "p25": 3585.0,
+      "p50": 3972.0,
+      "p75": 4407.0,
+      "p90": 4876.0,
+      "p95": 5232.0,
+      "p99": 6293.42
+    },
+    "histogram": [
+      {
+        "start": 783.0,
+        "end": 1230.42,
+        "count": 60
+      },
+      {
+        "start": 1230.42,
+        "end": 1677.85,
+        "count": 16
+      },
+      {
+        "start": 1677.85,
+        "end": 2125.28,
+        "count": 151
+      },
+      {
+        "start": 2125.28,
+        "end": 2572.7,
+        "count": 1526
+      },
+      {
+        "start": 2572.7,
+        "end": 3020.12,
+        "count": 8579
+      },
+      {
+        "start": 3020.12,
+        "end": 3467.55,
+        "count": 30652
+      },
+      {
+        "start": 3467.55,
+        "end": 3914.97,
+        "count": 59543
+      },
+      {
+        "start": 3914.97,
+        "end": 4362.4,
+        "count": 58401
+      },
+      {
+        "start": 4362.4,
+        "end": 4809.83,
+        "count": 34168
+      },
+      {
+        "start": 4809.83,
+        "end": 5257.25,
+        "count": 14474
+      },
+      {
+        "start": 5257.25,
+        "end": 5704.68,
+        "count": 5514
+      },
+      {
+        "start": 5704.68,
+        "end": 6152.1,
+        "count": 2260
+      },
+      {
+        "start": 6152.1,
+        "end": 6599.53,
+        "count": 1074
+      },
+      {
+        "start": 6599.53,
+        "end": 7046.95,
+        "count": 579
+      },
+      {
+        "start": 7046.95,
+        "end": 7494.38,
+        "count": 342
+      },
+      {
+        "start": 7494.38,
+        "end": 7941.8,
+        "count": 222
+      },
+      {
+        "start": 7941.8,
+        "end": 8389.23,
+        "count": 139
+      },
+      {
+        "start": 8389.23,
+        "end": 8836.65,
+        "count": 79
+      },
+      {
+        "start": 8836.65,
+        "end": 9284.08,
+        "count": 42
+      },
+      {
+        "start": 9284.08,
+        "end": 9731.5,
+        "count": 32
+      },
+      {
+        "start": 9731.5,
+        "end": 10178.93,
+        "count": 27
+      },
+      {
+        "start": 10178.93,
+        "end": 10626.35,
+        "count": 25
+      },
+      {
+        "start": 10626.35,
+        "end": 11073.77,
+        "count": 16
+      },
+      {
+        "start": 11073.77,
+        "end": 11521.2,
+        "count": 11
+      },
+      {
+        "start": 11521.2,
+        "end": 11968.62,
+        "count": 6
+      },
+      {
+        "start": 11968.62,
+        "end": 12416.05,
+        "count": 5
+      },
+      {
+        "start": 12416.05,
+        "end": 12863.48,
+        "count": 2
+      },
+      {
+        "start": 12863.48,
+        "end": 13310.9,
+        "count": 3
+      },
+      {
+        "start": 13310.9,
+        "end": 13758.33,
+        "count": 6
+      },
+      {
+        "start": 13758.33,
+        "end": 14205.75,
+        "count": 0
+      },
+      {
+        "start": 14205.75,
+        "end": 14653.18,
+        "count": 0
+      },
+      {
+        "start": 14653.18,
+        "end": 15100.6,
+        "count": 0
+      },
+      {
+        "start": 15100.6,
+        "end": 15548.02,
+        "count": 1
+      },
+      {
+        "start": 15548.02,
+        "end": 15995.45,
+        "count": 1
+      },
+      {
+        "start": 15995.45,
+        "end": 16442.88,
+        "count": 1
+      },
+      {
+        "start": 16442.88,
+        "end": 16890.3,
+        "count": 1
+      },
+      {
+        "start": 16890.3,
+        "end": 17337.73,
+        "count": 0
+      },
+      {
+        "start": 17337.73,
+        "end": 17785.15,
+        "count": 0
+      },
+      {
+        "start": 17785.15,
+        "end": 18232.58,
+        "count": 0
+      },
+      {
+        "start": 18232.58,
+        "end": 18680.0,
+        "count": 1
+      }
+    ]
+  },
+  "source_counts": [
+    {
+      "source": "mahabharata",
+      "records": 73396
+    },
+    {
+      "source": "valmiki-ramayana",
+      "records": 18280
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+      "records": 13315
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+      "records": 10649
+    },
+    {
+      "source": "upa-purana/srimad-devibhagavatam",
+      "records": 8003
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/matsya-mahapurana",
+      "records": 7340
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/vayu-mahapurana/text-with-translation",
+      "records": 5444
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/linga-mahapurana",
+      "records": 5122
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/skanda-mahapuranam",
+      "records": 4525
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/markandeya-purana",
+      "records": 3547
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/vamana-purana",
+      "records": 3048
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+      "records": 3000
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/kurma-mahapurana",
+      "records": 2702
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/visnu-purana",
+      "records": 2453
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/narasimha-puranam",
+      "records": 1667
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-1",
+      "records": 1622
+    },
+    {
+      "source": "scientific-literature/literature/mayamatam",
+      "records": 1484
+    },
+    {
+      "source": "scientific-literature/chemistry/rasaratna-samuchchaya",
+      "records": 1450
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/shrimad-bhagwad",
+      "records": 1349
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/bhavisya-mahapuranam",
+      "records": 1191
+    },
+    {
+      "source": "Uddhava_Gita",
+      "records": 1080
+    },
+    {
+      "source": "darshana/mimamsa/slokavartikam-vol-ii",
+      "records": 1037
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-i",
+      "records": 1036
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-samgraha-with-shashilekha-commentary/athottartarantam",
+      "records": 1023
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/brahmanda-mahapuranam",
+      "records": 1012
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/agni",
+      "records": 1012
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-iii/cikitsha-sithana",
+      "records": 955
+    },
+    {
+      "source": "Sushruta_Samhita_with_Hindi_Commentary_named_Ayurveda_Rahasyadipika_Vol_I",
+      "records": 835
+    },
+    {
+      "source": "Charakasamhita",
+      "records": 817
+    },
+    {
+      "source": "upaveda/natyashastra/translation-with-chandrika-notes-by-dr-sudhakar-malaviya/vol-iii",
+      "records": 811
+    },
+    {
+      "source": "upaveda/natyashastra/translation-with-chandrika-notes-by-dr-sudhakar-malaviya/vol-ii",
+      "records": 801
+    },
+    {
+      "source": "darshana/vedanta/minor-works-of-sri-sankaracarya",
+      "records": 795
+    },
+    {
+      "source": "upaveda/natyashastra/translation-with-chandrika-notes-by-dr-sudhakar-malaviya/vol-iv",
+      "records": 790
+    },
+    {
+      "source": "smrutis/yajnyavalkyasmruti",
+      "records": 736
+    },
+    {
+      "source": "lexicon/vaijayantikosa-ii",
+      "records": 732
+    },
+    {
+      "source": "bhagwadgita",
+      "records": 700
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/sutrasthanam",
+      "records": 693
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/chikisthnam",
+      "records": 688
+    },
+    {
+      "source": "lexicon/medinikosa-of-sri-medinikara",
+      "records": 683
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/vayu-mahapurana/mulamatra-samhita",
+      "records": 662
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-ii/sutrasthana",
+      "records": 641
+    },
+    {
+      "source": "upa-purana/kapila",
+      "records": 633
+    },
+    {
+      "source": "shiksha_samgraha",
+      "records": 631
+    },
+    {
+      "source": "lexicon/vaijayantikosa-i",
+      "records": 595
+    },
+    {
+      "source": "vedas/atharva-veda/sasnskrit-samhita",
+      "records": 575
+    },
+    {
+      "source": "upaveda/natyashastra/translation-with-chandrika-notes-by-dr-sudhakar-malaviya/vol-v",
+      "records": 572
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/uttarsthanam",
+      "records": 571
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/naradiya-mahapuranam",
+      "records": 564
+    },
+    {
+      "source": "upa-purana/dattapuranam",
+      "records": 560
+    },
+    {
+      "source": "other-literature/stories/hitopadesa",
+      "records": 558
+    },
+    {
+      "source": "brahmasutra",
+      "records": 555
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-samgraha-with-shashilekha-commentary/sutrasthanam",
+      "records": 515
+    },
+    {
+      "source": "Asvalayana_Samhita_Rgveda_Padapatha_Vol_II",
+      "records": 508
+    },
+    {
+      "source": "smrutis/parashar-smruti",
+      "records": 487
+    },
+    {
+      "source": "brahmana-granth/aitarerybrahmana",
+      "records": 449
+    },
+    {
+      "source": "Sushruta_Samhita_with_Hindi_Commentary_named_Ayurveda_Rahasyadipika_Vol_II",
+      "records": 445
+    },
+    {
+      "source": "upaveda/natyashastra/translation-with-chandrika-notes-by-dr-sudhakar-malaviya/vol-i",
+      "records": 437
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-iii/nidina-sthana",
+      "records": 382
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-samgraha-with-shashilekha-commentary/chikitsithsthanam",
+      "records": 375
+    },
+    {
+      "source": "darshana/mimamsa/slokavartikam-vol-iii",
+      "records": 374
+    },
+    {
+      "source": "Rigveda_Sayan_Bhasya_Vol_II",
+      "records": 374
+    },
+    {
+      "source": "darshana/mimamsa/slokavartikam-vol-i",
+      "records": 370
+    },
+    {
+      "source": "darshana/sarvadarshanasamgrah",
+      "records": 370
+    },
+    {
+      "source": "Rigveda_Shakala_SayanBhasya_Vol_IV",
+      "records": 366
+    },
+    {
+      "source": "scientific-literature/brihat-samhita",
+      "records": 359
+    },
+    {
+      "source": "vedas/yajur-veda/krishna-yajur-veda/taittiriya/vol-i",
+      "records": 346
+    },
+    {
+      "source": "other-literature/kavya/raghuvamsham-by-kalidasa-i-v",
+      "records": 344
+    },
+    {
+      "source": "Yajnavalkya_Siksha",
+      "records": 334
+    },
+    {
+      "source": "Taittiriya_Aranyakam_II",
+      "records": 326
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/nidansthanam",
+      "records": 326
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-ii/sarira-sthana",
+      "records": 308
+    },
+    {
+      "source": "Ashtavakra_Gita",
+      "records": 298
+    },
+    {
+      "source": "Asvalayana_Samhita_Rgveda_Padapatha_Vol_I",
+      "records": 296
+    },
+    {
+      "source": "darshana/samkhya/kapilopadesha",
+      "records": 282
+    },
+    {
+      "source": "Rigveda_Shakala_SayanBhasya_Vol_III",
+      "records": 280
+    },
+    {
+      "source": "Rigveda_Subodh_Bhasya_Vol_II",
+      "records": 277
+    },
+    {
+      "source": "vedas/yajur-veda/shukla-yajur-veda/vajasneyi/shuklayajurved-samhita",
+      "records": 276
+    },
+    {
+      "source": "Rigveda_Subodh_Bhasya_Vol_III",
+      "records": 275
+    },
+    {
+      "source": "Avadhuta_Gita",
+      "records": 271
+    },
+    {
+      "source": "brahmana-granth/taittiriya-brahamana/text-with-sayana-bhashya",
+      "records": 270
+    },
+    {
+      "source": "other-literature/kavya/raghuvamsham-by-kalidasa-vi-x",
+      "records": 244
+    },
+    {
+      "source": "vedas/yajur-veda/krishna-yajur-veda/taittiriya/vol-iii/part-i",
+      "records": 242
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-samgraha-with-shashilekha-commentary/nidansthanam",
+      "records": 230
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/shrimad-bhagwad/contentlist",
+      "records": 229
+    },
+    {
+      "source": "other-literature/kavya/kumarasambhava-by-kalidasa",
+      "records": 228
+    },
+    {
+      "source": "lexicon/abhidhana-chintamani-iii",
+      "records": 221
+    },
+    {
+      "source": "lexicon/vaijayantikosa-iii",
+      "records": 217
+    },
+    {
+      "source": "Rigveda_Subodh_Bhasya_Vol_I",
+      "records": 217
+    },
+    {
+      "source": "lexicon/abhidhana-chintamani-ii",
+      "records": 215
+    },
+    {
+      "source": "other-literature/kavya/kumarasambhava-by-kalidasa/references",
+      "records": 211
+    },
+    {
+      "source": "upanishad/main-upanishad/mandukya/text-with-translation/based-on-gaudapadas-karika-by-swami-lokeswarananda",
+      "records": 203
+    },
+    {
+      "source": "upaveda/natyashastra/translation-with-chandrika-notes-by-dr-sudhakar-malaviya/vol-vi",
+      "records": 202
+    },
+    {
+      "source": "other-literature/nataka/nagananda-by-shriharsha/references",
+      "records": 200
+    },
+    {
+      "source": "other-literature/kavya/raghuvamsham-by-kalidasa-xi-i",
+      "records": 198
+    },
+    {
+      "source": "brahmana-granth/aitarerybrahmana/sayana-bhashya-with-hindi-commentary",
+      "records": 195
+    },
+    {
+      "source": "yoga-sutra",
+      "records": 195
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-iii/kalapa-siddhi-sthana",
+      "records": 186
+    },
+    {
+      "source": "other-literature/kavya/niti-and-vairagya-shatakas",
+      "records": 186
+    },
+    {
+      "source": "scientific-literature/farming/krsi-parasara",
+      "records": 179
+    },
+    {
+      "source": "Sushenas_Ayurveda_mahodadhi_Annapana_Viddh",
+      "records": 166
+    },
+    {
+      "source": "lexicon/abhidhana-chintamani-iv",
+      "records": 163
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/sarirsthanam",
+      "records": 158
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/kalpsiddhisthanam",
+      "records": 155
+    },
+    {
+      "source": "Taittiriya_Brahmana_Vol_II",
+      "records": 148
+    },
+    {
+      "source": "vedas/sama-veda/commentry-by-madhav",
+      "records": 126
+    },
+    {
+      "source": "Taittiriya_Brahmana_Vol_I",
+      "records": 125
+    },
+    {
+      "source": "vedas/yajur-veda/krishna-yajur-veda/kathak-samhita",
+      "records": 124
+    },
+    {
+      "source": "other-literature/nataka/the-abhijnanshakuntalam-by-kalidasa/content-list",
+      "records": 122
+    },
+    {
+      "source": "vedangas/the-prosody-of-pingala",
+      "records": 122
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-samgraha-with-shashilekha-commentary/kalpsthanam",
+      "records": 120
+    },
+    {
+      "source": "upaveda/natyashastra/translation-with-chandrika-notes-by-dr-sudhakar-malaviya/vol-vii",
+      "records": 119
+    },
+    {
+      "source": "other-literature/nataka/the-mricchakatikam-of-shudraka",
+      "records": 119
+    },
+    {
+      "source": "Shwetashwataropanishad",
+      "records": 116
+    },
+    {
+      "source": "Aitareya_Brahmana_Vol_II",
+      "records": 116
+    },
+    {
+      "source": "Chandogya_Brahmanam_Vol_II",
+      "records": 111
+    },
+    {
+      "source": "other-literature/nataka/uttarramcharitam-by-bhavabhuti",
+      "records": 104
+    },
+    {
+      "source": "Rigveda_Subodh_Bhasya_Vol_IV",
+      "records": 101
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-samgraha-with-shashilekha-commentary/sarirsthanam",
+      "records": 100
+    },
+    {
+      "source": "jain-scriptures/painnayasuttaim",
+      "records": 100
+    },
+    {
+      "source": "vedas/yajur-veda/krishna-yajur-veda/taittiriya/vol-iv/part-ii",
+      "records": 98
+    },
+    {
+      "source": "other-literature/nataka/svapnavasavadattam-by-bhasa/references",
+      "records": 97
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-18",
+      "records": 96
+    },
+    {
+      "source": "vedas/yajur-veda/krishna-yajur-veda/maitrayani-samhita",
+      "records": 95
+    },
+    {
+      "source": "darshana/yog/yogsutram",
+      "records": 91
+    },
+    {
+      "source": "Samaveda-Ka-Subodha-Bhashya-by_Pt-Damodar_Satavaleker",
+      "records": 90
+    },
+    {
+      "source": "other-literature/nataka/the-mricchakatikam-of-shudraka/references",
+      "records": 89
+    },
+    {
+      "source": "vedas/yajur-veda/shukla-yajur-veda/kanva-samhita",
+      "records": 88
+    },
+    {
+      "source": "Taittiriya_Aranyakam_I",
+      "records": 84
+    },
+    {
+      "source": "vedas/sama-veda/samved-samhita-mul-matram",
+      "records": 80
+    },
+    {
+      "source": "lexicon/abhidhana-chintamani-i",
+      "records": 79
+    },
+    {
+      "source": "Aitareya_Brahmana_Vol_I",
+      "records": 79
+    },
+    {
+      "source": "other-literature/nataka/the-abhijnanshakuntalam-by-kalidasa/references",
+      "records": 79
+    },
+    {
+      "source": "Samavedasamhitai_Tamil",
+      "records": 78
+    },
+    {
+      "source": "other-literature/nataka/the-abhijnanshakuntalam-by-kalidasa",
+      "records": 77
+    },
+    {
+      "source": "Ayurvedasutram_with_the_commentary_of_Yoganandanatha",
+      "records": 76
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-18",
+      "records": 75
+    },
+    {
+      "source": "sutra/naradabhaktisutra/references",
+      "records": 75
+    },
+    {
+      "source": "other-literature/nataka/malavikagnimitram-by-kalidasa",
+      "records": 75
+    },
+    {
+      "source": "brahmana-granth/gopath-brahmanam/text-with-hindi-translation",
+      "records": 71
+    },
+    {
+      "source": "darshana/mimamsa/mimamsanyayaprakasha",
+      "records": 69
+    },
+    {
+      "source": "upanishad/main-upanishad/katha/text-with-translation",
+      "records": 69
+    },
+    {
+      "source": "vedas/yajur-veda/krishna-yajur-veda/taittiriya/vol-iii/part-ii",
+      "records": 68
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-18",
+      "records": 67
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-18",
+      "records": 67
+    },
+    {
+      "source": "Kapila_Gita",
+      "records": 67
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/content-list",
+      "records": 66
+    },
+    {
+      "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+      "records": 66
+    },
+    {
+      "source": "upanishad/main-upanishad/katha/translation-based-on-sanakaras-commentary/by-swami-lokeswarananda",
+      "records": 64
+    },
+    {
+      "source": "other-literature/kavya/bhaminivilasa",
+      "records": 64
+    },
+    {
+      "source": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_02",
+      "records": 63
+    },
+    {
+      "source": "Sruti_Gita",
+      "records": 63
+    },
+    {
+      "source": "lexicon/amrkosh",
+      "records": 62
+    },
+    {
+      "source": "other-literature/nataka/uttarramcharitam-by-bhavabhuti/references",
+      "records": 61
+    },
+    {
+      "source": "upa-purana/dattapuranam/chapter-21",
+      "records": 60
+    },
+    {
+      "source": "other-literature/nataka/mudrarashasam-by-vishakhadattam",
+      "records": 60
+    },
+    {
+      "source": "other-literature/kavya/raghuvamsham-by-kalidasa-xi-i/references",
+      "records": 59
+    },
+    {
+      "source": "scientific-literature/mathematics/lilavati-of-sri-bhaskaracarya",
+      "records": 59
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-02",
+      "records": 58
+    },
+    {
+      "source": "upanishad/main-upanishad/katha/translation-based-on-sanakaras-commentary/by-swami-gambhirananda",
+      "records": 56
+    },
+    {
+      "source": "jain-scriptures/panchastikaysangraha",
+      "records": 56
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/shrimad-bhagwad/chapter-04",
+      "records": 55
+    },
+    {
+      "source": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_03",
+      "records": 54
+    },
+    {
+      "source": "other-literature/nataka/venisamharam-by-bhattanarayana",
+      "records": 54
+    },
+    {
+      "source": "upanishad/main-upanishad/shwetashwatar/text-with-translation",
+      "records": 53
+    },
+    {
+      "source": "upanishad/main-upanishad/katha/translation-based-on-sanakaras-commentary/by-swami-gambhirananda/content-list",
+      "records": 53
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/appendix-i",
+      "records": 53
+    },
+    {
+      "source": "other-literature/nataka/venisamharam-by-bhattanarayana/references",
+      "records": 53
+    },
+    {
+      "source": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_01",
+      "records": 52
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-02",
+      "records": 52
+    },
+    {
+      "source": "upa-purana/dattapuranam/chapter-26",
+      "records": 52
+    },
+    {
+      "source": "other-literature/kavya/vairagya-and-shringara-shatakam",
+      "records": 52
+    },
+    {
+      "source": "darshana/samkhya/samkhyakarika-of-isvarakrsna-with-the-matharavritti-of-matharacarya",
+      "records": 51
+    },
+    {
+      "source": "vedangas/grihya-sutra",
+      "records": 49
+    },
+    {
+      "source": "other-literature/kavya/shri-ram-charita-manasam",
+      "records": 48
+    },
+    {
+      "source": "darshana/vaisheshika/vaisesikasutropaskara/content-list",
+      "records": 48
+    },
+    {
+      "source": "jain-scriptures/shri-sthanangasutram",
+      "records": 46
+    },
+    {
+      "source": "jain-scriptures/ashtapahuda",
+      "records": 46
+    },
+    {
+      "source": "Aitareya_Aranyakam",
+      "records": 45
+    },
+    {
+      "source": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_08",
+      "records": 45
+    },
+    {
+      "source": "aranyaka/maitrayaniyam-aaranyakam/chapter-01",
+      "records": 45
+    },
+    {
+      "source": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_10",
+      "records": 44
+    },
+    {
+      "source": "jain-scriptures/anuyogadvarasutram",
+      "records": 43
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/sutrasthanam/chapter-05",
+      "records": 43
+    },
+    {
+      "source": "Niruktam_Vol_III",
+      "records": 43
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-01",
+      "records": 42
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-03",
+      "records": 41
+    },
+    {
+      "source": "other-literature/kavya/kumarasambhava-by-kalidasa/content-list",
+      "records": 40
+    },
+    {
+      "source": "other-literature/kavya/raghuvamsham-by-kalidasa-i-v/content-list",
+      "records": 40
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-01",
+      "records": 40
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/shrimad-bhagwad/references",
+      "records": 40
+    },
+    {
+      "source": "Niruktam_Vol_IV",
+      "records": 39
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-06",
+      "records": 39
+    },
+    {
+      "source": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_07",
+      "records": 37
+    },
+    {
+      "source": "Chandogya_Brahmanam_Vol_I",
+      "records": 37
+    },
+    {
+      "source": "upa-purana/kapila/content-list",
+      "records": 37
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/vayu-mahapurana/text-with-translation/vol-ii/chapter-76",
+      "records": 37
+    },
+    {
+      "source": "other-literature/nataka/svapnavasavadattam-by-bhasa",
+      "records": 37
+    },
+    {
+      "source": "upanishad/other-upanishads/mahanarayana-upanisad",
+      "records": 37
+    },
+    {
+      "source": "other-literature/nataka/vikramorvashiyam-by-kalidasa",
+      "records": 36
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/narasimha-puranam/chapter-03",
+      "records": 36
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/sarirsthanam/chapter-01",
+      "records": 36
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-10",
+      "records": 35
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/sutrasthanam/chapter-19",
+      "records": 34
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-04",
+      "records": 34
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/siva-mahapurana/vol-i/chapter-19",
+      "records": 34
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-10",
+      "records": 34
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-04",
+      "records": 33
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-11",
+      "records": 33
+    },
+    {
+      "source": "Rigveda_Sayan_Bhasya_Vol_I",
+      "records": 33
+    },
+    {
+      "source": "Chandogya_Brahmanam_Vol_III",
+      "records": 32
+    },
+    {
+      "source": "other-literature/nataka/ratnavali-by-shriharsha",
+      "records": 32
+    },
+    {
+      "source": "other-literature/kavya/the-rtusamhara-by-kalidasa",
+      "records": 32
+    },
+    {
+      "source": "other-literature/nataka/madhyama-vyayoga-by-bhasha",
+      "records": 32
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-03",
+      "records": 32
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/siva-mahapurana/vol-ii/chapter-128",
+      "records": 31
+    },
+    {
+      "source": "jain-scriptures/panchaastikay",
+      "records": 31
+    },
+    {
+      "source": "other-literature/nataka/mudrarashasam-by-vishakhadattam/references",
+      "records": 31
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-07",
+      "records": 30
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/narasimha-puranam/chapter-17",
+      "records": 30
+    },
+    {
+      "source": "other-literature/manglacharana",
+      "records": 30
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-09",
+      "records": 30
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-13",
+      "records": 30
+    },
+    {
+      "source": "other-literature/nataka/priyadarshika-by-shriharsha",
+      "records": 29
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-09",
+      "records": 29
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-07",
+      "records": 28
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-11",
+      "records": 27
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-05",
+      "records": 27
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-17",
+      "records": 27
+    },
+    {
+      "source": "Shatpatha_Brahmana_Mandhyandina_Vol-II",
+      "records": 27
+    },
+    {
+      "source": "itihaas/mahabharat/text-with-translation/vol-iv/chapter-121",
+      "records": 26
+    },
+    {
+      "source": "sampraday/pushti-marg/shree-sarvottam-stotaram",
+      "records": 26
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-06",
+      "records": 25
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-08",
+      "records": 25
+    },
+    {
+      "source": "Niruktam_Vol_II",
+      "records": 25
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-i/chapter-13",
+      "records": 25
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-17",
+      "records": 25
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-14",
+      "records": 24
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-13",
+      "records": 24
+    },
+    {
+      "source": "upanishad/main-upanishad/mundaka/translation-based-on-sanakaras-commentary/by-swami-lokeswarananda",
+      "records": 24
+    },
+    {
+      "source": "upanishad/main-upanishad/mundaka/text-with-translation",
+      "records": 24
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-05",
+      "records": 24
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-14",
+      "records": 23
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-16",
+      "records": 23
+    },
+    {
+      "source": "other-literature/nataka/nagananda-by-shriharsha",
+      "records": 23
+    },
+    {
+      "source": "upa-purana/dattapuranam/chapter-18",
+      "records": 23
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-02",
+      "records": 23
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/matsya-mahapurana/vol-i/chapter-113",
+      "records": 23
+    },
+    {
+      "source": "upa-purana/dattapuranam/chapter-23",
+      "records": 22
+    },
+    {
+      "source": "Ved_Vedang_gp_01",
+      "records": 22
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-16",
+      "records": 22
+    },
+    {
+      "source": "sampraday/pushti-marg/balbodha",
+      "records": 21
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/siva-mahapurana/vol-i/chapter-10",
+      "records": 20
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-01",
+      "records": 20
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-12",
+      "records": 20
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/sutrasthanam/chapter-18",
+      "records": 20
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-08",
+      "records": 20
+    },
+    {
+      "source": "jain-scriptures/suyagadangasuttam",
+      "records": 20
+    },
+    {
+      "source": "sampraday/pushti-marg/pusti-pravah-maryada-bhedah",
+      "records": 19
+    },
+    {
+      "source": "other-literature/nataka/vikramorvashiyam-by-kalidasa/references",
+      "records": 19
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-02",
+      "records": 19
+    },
+    {
+      "source": "darshana/samkhya/samkhyakarika-of-isvarakrsna-with-commentary-of-gaudapada",
+      "records": 19
+    },
+    {
+      "source": "other-literature/nataka/priyadarshika-by-shriharsha/references",
+      "records": 18
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-01",
+      "records": 18
+    },
+    {
+      "source": "Taittiriya_Brahmana_Vol_III",
+      "records": 18
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-17",
+      "records": 17
+    },
+    {
+      "source": "Ashtadhyayi_Panini_SCV_Vol_VII",
+      "records": 17
+    },
+    {
+      "source": "Brihadaranyaka_Upanishad",
+      "records": 17
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-17",
+      "records": 17
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-12",
+      "records": 17
+    },
+    {
+      "source": "sampraday/pushti-marg/nirodhlakshanam",
+      "records": 17
+    },
+    {
+      "source": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_09",
+      "records": 17
+    },
+    {
+      "source": "sampraday/pushti-marg/sanyas-nirnayah",
+      "records": 17
+    },
+    {
+      "source": "DHARANA_A_YOGIC_SCIENCE",
+      "records": 16
+    },
+    {
+      "source": "Niruktam_Vol_I",
+      "records": 16
+    },
+    {
+      "source": "darshana/nyay/nyayabhashya/content-list",
+      "records": 16
+    },
+    {
+      "source": "other-literature/nataka/priyadarshika-by-shriharsha/content-list",
+      "records": 16
+    },
+    {
+      "source": "sampraday/pushti-marg/siddhant-muktavali",
+      "records": 16
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-15",
+      "records": 16
+    },
+    {
+      "source": "darshana/samkhya/samkhyakarika-of-isvarakrsna-with-the-tattva-kaumudi-of-sri-vacaspati-misra",
+      "records": 16
+    },
+    {
+      "source": "other-literature/nataka/ratnavali-by-shriharsha/content-list",
+      "records": 16
+    },
+    {
+      "source": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_04",
+      "records": 15
+    },
+    {
+      "source": "other-literature/kavya/raghuvamsham-by-kalidasa-vi-x/content-list",
+      "records": 15
+    },
+    {
+      "source": "upanishad/main-upanishad/mundaka/translation-based-on-sanakaras-commentary/by-swami-gambhirananda",
+      "records": 15
+    },
+    {
+      "source": "gita/bhagwad-geeta/holy-geeta-by-swami-chinmayananda/chapter-15",
+      "records": 15
+    },
+    {
+      "source": "upanishad/main-upanishad/taittiriya/text-with-translation/by-swami-sarvananda",
+      "records": 15
+    },
+    {
+      "source": "other-literature/kavya/raghuvamsham-by-kalidasa-xi-i/content-list",
+      "records": 15
+    },
+    {
+      "source": "other-literature/kavya/gitagovinda-by-jayadeva",
+      "records": 15
+    },
+    {
+      "source": "sampraday/pushti-marg/vivekdhairyashraya",
+      "records": 15
+    },
+    {
+      "source": "brahmana-granth/gopath-brahmanam",
+      "records": 15
+    },
+    {
+      "source": "Pushpa_Sutra_Samaveda_Vol_II",
+      "records": 14
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/sutrasthanam/chapter-23",
+      "records": 14
+    },
+    {
+      "source": "smrutis/yajnyavalkyasmruti/content-list",
+      "records": 14
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-03",
+      "records": 14
+    },
+    {
+      "source": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_06",
+      "records": 14
+    },
+    {
+      "source": "vedangas/shulbasutram",
+      "records": 14
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-03",
+      "records": 14
+    },
+    {
+      "source": "वैदिकी_जीवन_दृष्टि",
+      "records": 13
+    },
+    {
+      "source": "other-literature/nataka/mudrarashasam-by-vishakhadattam/content-list",
+      "records": 13
+    },
+    {
+      "source": "Continuity_oral_textual_traditions_vedas_Dr_R_Suresha",
+      "records": 13
+    },
+    {
+      "source": "Ashtadhyayi_Panini_SCV_Vol_VIII",
+      "records": 13
+    },
+    {
+      "source": "vedas/atharva-veda/text-with-translation/kanda-2/suktha-xxi-to-xxx",
+      "records": 13
+    },
+    {
+      "source": "Ashtadhyayi_Panini_SCV_Vol_IV",
+      "records": 13
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-20",
+      "records": 13
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/narasimha-puranam/chapter-65",
+      "records": 13
+    },
+    {
+      "source": "darshana/vaisheshika/vaisesikasutropaskara",
+      "records": 13
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-20",
+      "records": 13
+    },
+    {
+      "source": "other-literature/nataka/ratnavali-by-shriharsha/references",
+      "records": 13
+    },
+    {
+      "source": "Jaiminiyopanishad_Brahmana",
+      "records": 13
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-15",
+      "records": 13
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/chapter-15",
+      "records": 13
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/sutrasthanam/chapter-25",
+      "records": 13
+    },
+    {
+      "source": "upanishad/main-upanishad/bruhadarnyak/translation-based-on-madhvacarya-commentary",
+      "records": 13
+    },
+    {
+      "source": "upanishad/main-upanishad/isha/translation-based-on-sanakaras-commentary/by-swami-lokeswarananda",
+      "records": 13
+    },
+    {
+      "source": "other-literature/nataka/venisamharam-by-bhattanarayana/chapter-03-section-1",
+      "records": 12
+    },
+    {
+      "source": "other-literature/nataka/svapnavasavadattam-by-bhasa/content-list",
+      "records": 12
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-9",
+      "records": 12
+    },
+    {
+      "source": "पञ्चमवेद_महाभारत_में_पादप_विचार",
+      "records": 12
+    },
+    {
+      "source": "ved_vedang_gp_41",
+      "records": 12
+    },
+    {
+      "source": "upanishad/main-upanishad/isha/translation-based-on-sanakaras-commentary/by-swami-gambhirananda",
+      "records": 12
+    },
+    {
+      "source": "jain-scriptures/thanangasuttam-samavayangasuttam-cha",
+      "records": 11
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/content-list",
+      "records": 11
+    },
+    {
+      "source": "Aitareyopanishad",
+      "records": 11
+    },
+    {
+      "source": "ved_vedang_gp_39",
+      "records": 11
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/narasimha-puranam/chapter-65-2",
+      "records": 11
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-16",
+      "records": 11
+    },
+    {
+      "source": "other-literature/discourses-on-kenopanisad",
+      "records": 11
+    },
+    {
+      "source": "upanishad/main-upanishad/kena/translation-based-on-sanakaras-commentary/by-swami-gambhirananda",
+      "records": 11
+    },
+    {
+      "source": "other-literature/nataka/vikramorvashiyam-by-kalidasa/content-list",
+      "records": 11
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/sutrasthanam/chapter-28",
+      "records": 10
+    },
+    {
+      "source": "ved_vedang_gp_45",
+      "records": 10
+    },
+    {
+      "source": "upa-purana/dattapuranam/chapter-22",
+      "records": 10
+    },
+    {
+      "source": "jain-scriptures/nandisuttam",
+      "records": 10
+    },
+    {
+      "source": "jain-scriptures/mahavira-and-his-teachings",
+      "records": 10
+    },
+    {
+      "source": "upa-purana/dattapuranam/chapter-24",
+      "records": 10
+    },
+    {
+      "source": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_05",
+      "records": 10
+    },
+    {
+      "source": "Shatpatha_Brahmana_Mandhyandina_Vol-I",
+      "records": 9
+    },
+    {
+      "source": "darshana/samkhya/samkhyakarika-of-isvarakrsna-with-commentary-of-gaudapada/content-list",
+      "records": 9
+    },
+    {
+      "source": "other-literature/kavya/shri-ram-charita-manasam/content-list",
+      "records": 9
+    },
+    {
+      "source": "other-literature/nataka/nagananda-by-shriharsha/content-list",
+      "records": 9
+    },
+    {
+      "source": "ved_vedang_gp_48",
+      "records": 9
+    },
+    {
+      "source": "Ashtadhyayi_Panini_SCV_Vol_VI",
+      "records": 9
+    },
+    {
+      "source": "itihaas/mahabharat/text-with-translation/vol-i/chapter-300",
+      "records": 9
+    },
+    {
+      "source": "upa-purana/dattapuranam/chapter-17",
+      "records": 9
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/sutrasthanam/chapter-06",
+      "records": 9
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/skanda-purana",
+      "records": 9
+    },
+    {
+      "source": "darshana/nyay/nyayabhashya",
+      "records": 9
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-1",
+      "records": 8
+    },
+    {
+      "source": "Jaiminiyasamagana_origin_Prof_CMNeelakandan",
+      "records": 8
+    },
+    {
+      "source": "sampraday/pushti-marg/siddhantarahasyam",
+      "records": 8
+    },
+    {
+      "source": "वैदिकं_ब्रह्माण्डं_खगोलशास्त्रं_च",
+      "records": 8
+    },
+    {
+      "source": "sampraday/pushti-marg/bhakti-vardhini",
+      "records": 8
+    },
+    {
+      "source": "other-literature/nataka/malavikagnimitram-by-kalidasa/references",
+      "records": 8
+    },
+    {
+      "source": "Ashtadhyayi_Panini_SCV_Vol_V",
+      "records": 8
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-09",
+      "records": 8
+    },
+    {
+      "source": "gopath_Brahmana",
+      "records": 8
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/preface",
+      "records": 8
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-10",
+      "records": 8
+    },
+    {
+      "source": "sampraday/pushti-marg/navratnam",
+      "records": 8
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-11",
+      "records": 8
+    },
+    {
+      "source": "other-literature/nataka/the-mricchakatikam-of-shudraka/content-list",
+      "records": 8
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-12",
+      "records": 7
+    },
+    {
+      "source": "sampraday/pushti-marg/krushnashray-stotram",
+      "records": 7
+    },
+    {
+      "source": "VB_05_08",
+      "records": 7
+    },
+    {
+      "source": "ved_vedang_gp_23",
+      "records": 7
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-samgraha-with-shashilekha-commentary/content-list",
+      "records": 7
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-samgraha-with-shashilekha-commentary/sutrasthanam/chapter-08",
+      "records": 7
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-19",
+      "records": 7
+    },
+    {
+      "source": "other-literature/nataka/malavikagnimitram-by-kalidasa/content-list",
+      "records": 7
+    },
+    {
+      "source": "Techniques_Recitation_Sakalasamhita_Prof_CMNeelakandan",
+      "records": 7
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-09",
+      "records": 7
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-with-sarvangasundar-commentary/sutrasthanam/chapter-24",
+      "records": 7
+    },
+    {
+      "source": "other-literature/nataka/uttarramcharitam-by-bhavabhuti/content-list",
+      "records": 7
+    },
+    {
+      "source": "शतपथ_ब्राह्मण_में_नारी",
+      "records": 7
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-16",
+      "records": 7
+    },
+    {
+      "source": "भूकम्प_का_ज्योतिषीय_विश्लेषण",
+      "records": 7
+    },
+    {
+      "source": "upanishad/main-upanishad/prashna/text-with-translation",
+      "records": 7
+    },
+    {
+      "source": "VB_05_04",
+      "records": 7
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-10",
+      "records": 7
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-04",
+      "records": 6
+    },
+    {
+      "source": "vedas/yajur-veda/krishna-yajur-veda/taittiriya/vol-ii/content-list",
+      "records": 6
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-13",
+      "records": 6
+    },
+    {
+      "source": "Ashtadhyayi_Panini_SCV_Vol_II",
+      "records": 6
+    },
+    {
+      "source": "वैखानसीय_मन्त्र_विमर्श",
+      "records": 6
+    },
+    {
+      "source": "Technique_Recitation_Samagana_Prof_CMNeelakandan",
+      "records": 6
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-10",
+      "records": 6
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-04",
+      "records": 6
+    },
+    {
+      "source": "वैदिकं_विज्ञानम्",
+      "records": 6
+    },
+    {
+      "source": "sampraday/pushti-marg/seva-falam",
+      "records": 6
+    },
+    {
+      "source": "KNOWLEDGE_OF_TAXONOMY_ANATOMY_AND_PHYSIOLOGY_OF_PLANTS_IN_SOME_SANSKRIT_TEXTS_OF_ANCIENT_INDIA",
+      "records": 6
+    },
+    {
+      "source": "other-literature/kavya/the-rtusamhara-by-kalidasa/references",
+      "records": 6
+    },
+    {
+      "source": "ved_vedang_gp_24",
+      "records": 6
+    },
+    {
+      "source": "sampraday/pushti-marg/antahakaran-prabodhah",
+      "records": 5
+    },
+    {
+      "source": "Sankhayana_Aranyakam",
+      "records": 5
+    },
+    {
+      "source": "other-literature/kavya/raghuvamsham-by-kalidasa-i-v/references",
+      "records": 5
+    },
+    {
+      "source": "brahmana-granth/shatapatha-brahmana",
+      "records": 5
+    },
+    {
+      "source": "ved_vedang_gp_11",
+      "records": 5
+    },
+    {
+      "source": "darshana/vedanta/minor-works-of-sri-sankaracarya/chapter-30",
+      "records": 5
+    },
+    {
+      "source": "Jatipanti_mandir_pravesh",
+      "records": 5
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-07",
+      "records": 5
+    },
+    {
+      "source": "India_known_Panini",
+      "records": 5
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-11",
+      "records": 5
+    },
+    {
+      "source": "ved_vedang_gp_27",
+      "records": 5
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-07",
+      "records": 5
+    },
+    {
+      "source": "Taittiriyopanishad",
+      "records": 5
+    },
+    {
+      "source": "upanishad/main-upanishad/taittiriya/text",
+      "records": 5
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-21",
+      "records": 4
+    },
+    {
+      "source": "अनन्ताकाशस्य_त्रिस्तरसम्बन्धि_वेदविज्ञानम्",
+      "records": 4
+    },
+    {
+      "source": "वेदों_में_दूत_और_गुप्तचर_व्यवस्था",
+      "records": 4
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-08",
+      "records": 4
+    },
+    {
+      "source": "other-literature/nataka/venisamharam-by-bhattanarayana/chapter-01-section-1",
+      "records": 4
+    },
+    {
+      "source": "sampraday/pushti-marg/jalbhedah",
+      "records": 4
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-14",
+      "records": 4
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-06",
+      "records": 4
+    },
+    {
+      "source": "वेदों_में_पर्यावरणीय_अध्ययन",
+      "records": 4
+    },
+    {
+      "source": "Ashtadhyayi_Panini_SCV_Vol_III",
+      "records": 4
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-05",
+      "records": 4
+    },
+    {
+      "source": "upanishad/main-upanishad/chandogya/text-with-translation",
+      "records": 4
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-11",
+      "records": 4
+    },
+    {
+      "source": "जनसंख्या-वृद्धि_एवं_कन्या-भ्रूण-हत्या_वेद-विरुद्ध",
+      "records": 4
+    },
+    {
+      "source": "अथर्ववेद_में_विष_चिकित्सा",
+      "records": 4
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-19",
+      "records": 4
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-06",
+      "records": 4
+    },
+    {
+      "source": "Ved_Vedang_gp_43",
+      "records": 4
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-12",
+      "records": 4
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-05",
+      "records": 4
+    },
+    {
+      "source": "other-literature/nataka/venisamharam-by-bhattanarayana/content-list",
+      "records": 4
+    },
+    {
+      "source": "VB_11_05",
+      "records": 4
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-08",
+      "records": 4
+    },
+    {
+      "source": "other-literature/kavya/kiratarjuniyam-by-bharavi/content-list",
+      "records": 4
+    },
+    {
+      "source": "upaveda/natyashastra/translation-by-manomohan-ghosh",
+      "records": 3
+    },
+    {
+      "source": "other-literature/kavya/bhaminivilasa/content-list",
+      "records": 3
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-4",
+      "records": 3
+    },
+    {
+      "source": "sampraday/pushti-marg/chatuhu-shlokee",
+      "records": 3
+    },
+    {
+      "source": "CONTRIBUTION_OF_THE_AITAREYA_ĀRANYAKA_TO_PHONETICS",
+      "records": 3
+    },
+    {
+      "source": "ved_vedang_gp_49",
+      "records": 3
+    },
+    {
+      "source": "vedas_and_sulbasutras_part1",
+      "records": 3
+    },
+    {
+      "source": "gita/astravakra-gita/with-commentary/chapter-14",
+      "records": 3
+    },
+    {
+      "source": "ved_vedang_gp_47",
+      "records": 3
+    },
+    {
+      "source": "ved_vedang_gp_22",
+      "records": 3
+    },
+    {
+      "source": "अथर्ववेदीया_कृषिस्तत्साधनं_वृष्टिश्च",
+      "records": 3
+    },
+    {
+      "source": "ved_vedang_gp_26",
+      "records": 3
+    },
+    {
+      "source": "Ved_mein_samajik_samrasta",
+      "records": 3
+    },
+    {
+      "source": "PHYSIOLOGY_OF_HEMOPOIETIC_SYSTEM_IN_AYURVEDA",
+      "records": 3
+    },
+    {
+      "source": "Pushpa_Sutra_Samaveda_Vol_I",
+      "records": 3
+    },
+    {
+      "source": "other-literature/kavya/raghuvamsham-by-kalidasa-i-v/chapter-02",
+      "records": 3
+    },
+    {
+      "source": "Vedo_me_Vidhivyavastha",
+      "records": 3
+    },
+    {
+      "source": "upanishad/main-upanishad/chandogya/translation-based-on-sanakaras-commentary",
+      "records": 3
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-7",
+      "records": 3
+    },
+    {
+      "source": "gita/astravakra-gita/with-english-translation/chapter-13",
+      "records": 3
+    },
+    {
+      "source": "औषधि_विज्ञान_में_ध्वनि_की_उपयोगिता",
+      "records": 3
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-2",
+      "records": 3
+    },
+    {
+      "source": "jain-scriptures/viyahapannattisuttam",
+      "records": 3
+    },
+    {
+      "source": "वेदों_में_पर्यावरण_संरक्षण",
+      "records": 2
+    },
+    {
+      "source": "upanishad/main-upanishad/mundaka/translation-based-on-sanakaras-commentary/by-swami-gambhirananda/content-list",
+      "records": 2
+    },
+    {
+      "source": "jain-scriptures/ayarangasuttam",
+      "records": 2
+    },
+    {
+      "source": "other-literature/kavya/the-rtusamhara-by-kalidasa/content-list",
+      "records": 2
+    },
+    {
+      "source": "darshana/mimamsa/mimamsaparibhasa-of-krsna-yajvan",
+      "records": 2
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-6",
+      "records": 2
+    },
+    {
+      "source": "ved_vedang_gp_30",
+      "records": 2
+    },
+    {
+      "source": "VB_10_07",
+      "records": 2
+    },
+    {
+      "source": "sampraday/pushti-marg/panchapadyani",
+      "records": 2
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-samgraha-with-shashilekha-commentary/sutrasthanam/chapter-34",
+      "records": 2
+    },
+    {
+      "source": "वेदों_में_मानस-चिकित्सा",
+      "records": 2
+    },
+    {
+      "source": "Presentation_Ayurveda",
+      "records": 2
+    },
+    {
+      "source": "SROTAS_IN_VEDAS",
+      "records": 2
+    },
+    {
+      "source": "other-literature/kavya/the-meghadutam-by-kalidasa/content-list",
+      "records": 2
+    },
+    {
+      "source": "darshana/nyay/nyayabhashya/references",
+      "records": 2
+    },
+    {
+      "source": "upanishad/main-upanishad/chandogya/text-with-translation/content-list",
+      "records": 2
+    },
+    {
+      "source": "upanishad/main-upanishad/bruhadarnyak/translation-based-on-madhvacarya-commentary/content-list",
+      "records": 2
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-3",
+      "records": 2
+    },
+    {
+      "source": "jain-scriptures/nayadhammakahao",
+      "records": 2
+    },
+    {
+      "source": "sampraday/pushti-marg/shiksha-siokaha",
+      "records": 2
+    },
+    {
+      "source": "other-literature/kavya/niti-and-vairagya-shatakas/references",
+      "records": 2
+    },
+    {
+      "source": "Ved_Vedang_gp_03",
+      "records": 2
+    },
+    {
+      "source": "darshana/vedanta/the-vedanta",
+      "records": 2
+    },
+    {
+      "source": "VB_06_13",
+      "records": 2
+    },
+    {
+      "source": "ved_vedang_gp_19",
+      "records": 2
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-12",
+      "records": 2
+    },
+    {
+      "source": "ved_vedang_gp_36",
+      "records": 2
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/vamana-purana/contents/fm",
+      "records": 2
+    },
+    {
+      "source": "Chandogyopanishad",
+      "records": 2
+    },
+    {
+      "source": "प्राचीन_भारतीय_गणित",
+      "records": 2
+    },
+    {
+      "source": "VB_09_09",
+      "records": 2
+    },
+    {
+      "source": "gita/bhagwad-geeta/geeta-press-bhagwad-geeta/references",
+      "records": 2
+    },
+    {
+      "source": "वेदों_में_गणितीय_संक्रियायें",
+      "records": 2
+    },
+    {
+      "source": "VB_08_02",
+      "records": 2
+    },
+    {
+      "source": "ved_vedang_gp_15",
+      "records": 1
+    },
+    {
+      "source": "sikh-scriptures/ggs-vol-1-part-e",
+      "records": 1
+    },
+    {
+      "source": "Ved_Vedang_gp_06",
+      "records": 1
+    },
+    {
+      "source": "upanishad/main-upanishad/isha/translation-based-on-sanakaras-commentary/by-swami-gambhirananda/content-list",
+      "records": 1
+    },
+    {
+      "source": "ved_vedang_gp_10",
+      "records": 1
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-samgraha-with-shashilekha-commentary/sutrasthanam/chapter-29",
+      "records": 1
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-13",
+      "records": 1
+    },
+    {
+      "source": "puranas-18-puranas-mahapurana/narasimha-puranam/content-list",
+      "records": 1
+    },
+    {
+      "source": "brahmana-granth/aitarerybrahmana/sayana-bhashya-with-hindi-commentary/vol-i/chapter-17",
+      "records": 1
+    },
+    {
+      "source": "शतपथ_ब्राह्मण_का_ध्वनि-विषयक_वैशिष्ट्य",
+      "records": 1
+    },
+    {
+      "source": "upanishad/main-upanishad/shwetashwatar/text-with-translation/content-list",
+      "records": 1
+    },
+    {
+      "source": "ved_vedang_gp_42",
+      "records": 1
+    },
+    {
+      "source": "vedas/yajur-veda/krishna-yajur-veda/taittiriya/vol-iv/part-i",
+      "records": 1
+    },
+    {
+      "source": "VB_05_07",
+      "records": 1
+    },
+    {
+      "source": "vedangas/vyakarana-of-panini/the-astadhyayi-of-panini",
+      "records": 1
+    },
+    {
+      "source": "वेदों_में_योग_विज्ञान",
+      "records": 1
+    },
+    {
+      "source": "VB_06_11",
+      "records": 1
+    },
+    {
+      "source": "वेदेषु_विमानशास्त्रम्_अन्तरिक्षयात्रा_च",
+      "records": 1
+    },
+    {
+      "source": "upanishad/main-upanishad/aitareya/translation-based-on-sanakaras-commentary",
+      "records": 1
+    },
+    {
+      "source": "darshana/sarvadarshanasamgrah/references",
+      "records": 1
+    },
+    {
+      "source": "Vedic_Rishikayen",
+      "records": 1
+    },
+    {
+      "source": "VB_06_14",
+      "records": 1
+    },
+    {
+      "source": "वैदिक_वाङ्गमय_में_यज्ञ_एवं_पर्यावरण",
+      "records": 1
+    },
+    {
+      "source": "अथर्ववेदीय_आदिसूक्त_पर_आयुर्वेदिक_दृष्टि",
+      "records": 1
+    },
+    {
+      "source": "buddhist-scriptures/the-essence-of-buddhism",
+      "records": 1
+    },
+    {
+      "source": "ved_vedang_gp_33",
+      "records": 1
+    },
+    {
+      "source": "darshana/vedanta/nimbaraka-philosophical-tradition/content-list",
+      "records": 1
+    },
+    {
+      "source": "वेद_की_त्रिसप्त_स्थापना_सतत_स्थायित्व_का_सिद्धान्त",
+      "records": 1
+    },
+    {
+      "source": "vedas_and_sulbasutras_part2",
+      "records": 1
+    },
+    {
+      "source": "ved_vedang_gp_08",
+      "records": 1
+    },
+    {
+      "source": "वैदिक_यज्ञ_एवं_यज्ञ_की_वैज्ञानिकता",
+      "records": 1
+    },
+    {
+      "source": "vedangas/nirukta-by-yaska/adhyay-5",
+      "records": 1
+    },
+    {
+      "source": "अर्थववेद_में_कृषिविज्ञान",
+      "records": 1
+    },
+    {
+      "source": "Ashtadhyayi_Panini_SCV_Vol_I",
+      "records": 1
+    },
+    {
+      "source": "other-literature/kavya/raghuvamsham-by-kalidasa-vi-x/references",
+      "records": 1
+    },
+    {
+      "source": "Report-on-Veda-ek-samagra-drishti-with-images",
+      "records": 1
+    },
+    {
+      "source": "Vartikas_Prof_Bhagyalata_Pataskar",
+      "records": 1
+    },
+    {
+      "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-i/content-list",
+      "records": 1
+    },
+    {
+      "source": "ved_vedang_gp_35",
+      "records": 1
+    },
+    {
+      "source": "Sruti_Dharmadhikari",
+      "records": 1
+    },
+    {
+      "source": "VB_10_12",
+      "records": 1
+    },
+    {
+      "source": "Ved_Vedang_gp_07",
+      "records": 1
+    },
+    {
+      "source": "Ved_Vedang_gp_05",
+      "records": 1
+    },
+    {
+      "source": "ved_vedang_gp_28",
+      "records": 1
+    }
+  ],
+  "source_categories": [
+    {
+      "category": "mahabharata",
+      "records": 73396
+    },
+    {
+      "category": "puranas-18-puranas-mahapurana",
+      "records": 70795
+    },
+    {
+      "category": "valmiki-ramayana",
+      "records": 18280
+    },
+    {
+      "category": "upaveda",
+      "records": 12492
+    },
+    {
+      "category": "upa-purana",
+      "records": 9419
+    },
+    {
+      "category": "other-literature",
+      "records": 4080
+    },
+    {
+      "category": "darshana",
+      "records": 3582
+    },
+    {
+      "category": "scientific-literature",
+      "records": 3531
+    },
+    {
+      "category": "lexicon",
+      "records": 2967
+    },
+    {
+      "category": "vedas",
+      "records": 2138
+    },
+    {
+      "category": "gita",
+      "records": 1654
+    },
+    {
+      "category": "smrutis",
+      "records": 1237
+    },
+    {
+      "category": "Uddhava_Gita",
+      "records": 1080
+    },
+    {
+      "category": "brahmana-granth",
+      "records": 1006
+    },
+    {
+      "category": "Sushruta_Samhita_with_Hindi_Commentary_named_Ayurveda_Rahasyadipika_Vol_I",
+      "records": 835
+    },
+    {
+      "category": "Charakasamhita",
+      "records": 817
+    },
+    {
+      "category": "bhagwadgita",
+      "records": 700
+    },
+    {
+      "category": "upanishad",
+      "records": 690
+    },
+    {
+      "category": "shiksha_samgraha",
+      "records": 631
+    },
+    {
+      "category": "brahmasutra",
+      "records": 555
+    },
+    {
+      "category": "Asvalayana_Samhita_Rgveda_Padapatha_Vol_II",
+      "records": 508
+    },
+    {
+      "category": "Sushruta_Samhita_with_Hindi_Commentary_named_Ayurveda_Rahasyadipika_Vol_II",
+      "records": 445
+    },
+    {
+      "category": "jain-scriptures",
+      "records": 380
+    },
+    {
+      "category": "Rigveda_Sayan_Bhasya_Vol_II",
+      "records": 374
+    },
+    {
+      "category": "Rigveda_Shakala_SayanBhasya_Vol_IV",
+      "records": 366
+    },
+    {
+      "category": "Yajnavalkya_Siksha",
+      "records": 334
+    },
+    {
+      "category": "Taittiriya_Aranyakam_II",
+      "records": 326
+    },
+    {
+      "category": "vedangas",
+      "records": 305
+    },
+    {
+      "category": "Ashtavakra_Gita",
+      "records": 298
+    },
+    {
+      "category": "Asvalayana_Samhita_Rgveda_Padapatha_Vol_I",
+      "records": 296
+    },
+    {
+      "category": "Rigveda_Shakala_SayanBhasya_Vol_III",
+      "records": 280
+    },
+    {
+      "category": "Rigveda_Subodh_Bhasya_Vol_II",
+      "records": 277
+    },
+    {
+      "category": "Rigveda_Subodh_Bhasya_Vol_III",
+      "records": 275
+    },
+    {
+      "category": "Avadhuta_Gita",
+      "records": 271
+    },
+    {
+      "category": "Rigveda_Subodh_Bhasya_Vol_I",
+      "records": 217
+    },
+    {
+      "category": "yoga-sutra",
+      "records": 195
+    },
+    {
+      "category": "sampraday",
+      "records": 184
+    },
+    {
+      "category": "Sushenas_Ayurveda_mahodadhi_Annapana_Viddh",
+      "records": 166
+    },
+    {
+      "category": "Taittiriya_Brahmana_Vol_II",
+      "records": 148
+    },
+    {
+      "category": "Taittiriya_Brahmana_Vol_I",
+      "records": 125
+    },
+    {
+      "category": "Shwetashwataropanishad",
+      "records": 116
+    },
+    {
+      "category": "Aitareya_Brahmana_Vol_II",
+      "records": 116
+    },
+    {
+      "category": "Chandogya_Brahmanam_Vol_II",
+      "records": 111
+    },
+    {
+      "category": "Rigveda_Subodh_Bhasya_Vol_IV",
+      "records": 101
+    },
+    {
+      "category": "Samaveda-Ka-Subodha-Bhashya-by_Pt-Damodar_Satavaleker",
+      "records": 90
+    },
+    {
+      "category": "Taittiriya_Aranyakam_I",
+      "records": 84
+    },
+    {
+      "category": "Aitareya_Brahmana_Vol_I",
+      "records": 79
+    },
+    {
+      "category": "Samavedasamhitai_Tamil",
+      "records": 78
+    },
+    {
+      "category": "Ayurvedasutram_with_the_commentary_of_Yoganandanatha",
+      "records": 76
+    },
+    {
+      "category": "sutra",
+      "records": 75
+    },
+    {
+      "category": "Kapila_Gita",
+      "records": 67
+    },
+    {
+      "category": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_02",
+      "records": 63
+    },
+    {
+      "category": "Sruti_Gita",
+      "records": 63
+    },
+    {
+      "category": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_03",
+      "records": 54
+    },
+    {
+      "category": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_01",
+      "records": 52
+    },
+    {
+      "category": "Aitareya_Aranyakam",
+      "records": 45
+    },
+    {
+      "category": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_08",
+      "records": 45
+    },
+    {
+      "category": "aranyaka",
+      "records": 45
+    },
+    {
+      "category": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_10",
+      "records": 44
+    },
+    {
+      "category": "Niruktam_Vol_III",
+      "records": 43
+    },
+    {
+      "category": "Niruktam_Vol_IV",
+      "records": 39
+    },
+    {
+      "category": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_07",
+      "records": 37
+    },
+    {
+      "category": "Chandogya_Brahmanam_Vol_I",
+      "records": 37
+    },
+    {
+      "category": "itihaas",
+      "records": 35
+    },
+    {
+      "category": "Rigveda_Sayan_Bhasya_Vol_I",
+      "records": 33
+    },
+    {
+      "category": "Chandogya_Brahmanam_Vol_III",
+      "records": 32
+    },
+    {
+      "category": "Shatpatha_Brahmana_Mandhyandina_Vol-II",
+      "records": 27
+    },
+    {
+      "category": "Niruktam_Vol_II",
+      "records": 25
+    },
+    {
+      "category": "Ved_Vedang_gp_01",
+      "records": 22
+    },
+    {
+      "category": "Taittiriya_Brahmana_Vol_III",
+      "records": 18
+    },
+    {
+      "category": "Ashtadhyayi_Panini_SCV_Vol_VII",
+      "records": 17
+    },
+    {
+      "category": "Brihadaranyaka_Upanishad",
+      "records": 17
+    },
+    {
+      "category": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_09",
+      "records": 17
+    },
+    {
+      "category": "DHARANA_A_YOGIC_SCIENCE",
+      "records": 16
+    },
+    {
+      "category": "Niruktam_Vol_I",
+      "records": 16
+    },
+    {
+      "category": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_04",
+      "records": 15
+    },
+    {
+      "category": "Pushpa_Sutra_Samaveda_Vol_II",
+      "records": 14
+    },
+    {
+      "category": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_06",
+      "records": 14
+    },
+    {
+      "category": "वैदिकी_जीवन_दृष्टि",
+      "records": 13
+    },
+    {
+      "category": "Continuity_oral_textual_traditions_vedas_Dr_R_Suresha",
+      "records": 13
+    },
+    {
+      "category": "Ashtadhyayi_Panini_SCV_Vol_VIII",
+      "records": 13
+    },
+    {
+      "category": "Ashtadhyayi_Panini_SCV_Vol_IV",
+      "records": 13
+    },
+    {
+      "category": "Jaiminiyopanishad_Brahmana",
+      "records": 13
+    },
+    {
+      "category": "पञ्चमवेद_महाभारत_में_पादप_विचार",
+      "records": 12
+    },
+    {
+      "category": "ved_vedang_gp_41",
+      "records": 12
+    },
+    {
+      "category": "Aitareyopanishad",
+      "records": 11
+    },
+    {
+      "category": "ved_vedang_gp_39",
+      "records": 11
+    },
+    {
+      "category": "ved_vedang_gp_45",
+      "records": 10
+    },
+    {
+      "category": "Krishnayajurveda_Taittiriya_Samhita_Tamil_Vol_05",
+      "records": 10
+    },
+    {
+      "category": "Shatpatha_Brahmana_Mandhyandina_Vol-I",
+      "records": 9
+    },
+    {
+      "category": "ved_vedang_gp_48",
+      "records": 9
+    },
+    {
+      "category": "Ashtadhyayi_Panini_SCV_Vol_VI",
+      "records": 9
+    },
+    {
+      "category": "Jaiminiyasamagana_origin_Prof_CMNeelakandan",
+      "records": 8
+    },
+    {
+      "category": "वैदिकं_ब्रह्माण्डं_खगोलशास्त्रं_च",
+      "records": 8
+    },
+    {
+      "category": "Ashtadhyayi_Panini_SCV_Vol_V",
+      "records": 8
+    },
+    {
+      "category": "gopath_Brahmana",
+      "records": 8
+    },
+    {
+      "category": "VB_05_08",
+      "records": 7
+    },
+    {
+      "category": "ved_vedang_gp_23",
+      "records": 7
+    },
+    {
+      "category": "Techniques_Recitation_Sakalasamhita_Prof_CMNeelakandan",
+      "records": 7
+    },
+    {
+      "category": "शतपथ_ब्राह्मण_में_नारी",
+      "records": 7
+    },
+    {
+      "category": "भूकम्प_का_ज्योतिषीय_विश्लेषण",
+      "records": 7
+    },
+    {
+      "category": "VB_05_04",
+      "records": 7
+    },
+    {
+      "category": "Ashtadhyayi_Panini_SCV_Vol_II",
+      "records": 6
+    },
+    {
+      "category": "वैखानसीय_मन्त्र_विमर्श",
+      "records": 6
+    },
+    {
+      "category": "Technique_Recitation_Samagana_Prof_CMNeelakandan",
+      "records": 6
+    },
+    {
+      "category": "वैदिकं_विज्ञानम्",
+      "records": 6
+    },
+    {
+      "category": "KNOWLEDGE_OF_TAXONOMY_ANATOMY_AND_PHYSIOLOGY_OF_PLANTS_IN_SOME_SANSKRIT_TEXTS_OF_ANCIENT_INDIA",
+      "records": 6
+    },
+    {
+      "category": "ved_vedang_gp_24",
+      "records": 6
+    },
+    {
+      "category": "Sankhayana_Aranyakam",
+      "records": 5
+    },
+    {
+      "category": "ved_vedang_gp_11",
+      "records": 5
+    },
+    {
+      "category": "Jatipanti_mandir_pravesh",
+      "records": 5
+    },
+    {
+      "category": "India_known_Panini",
+      "records": 5
+    },
+    {
+      "category": "ved_vedang_gp_27",
+      "records": 5
+    },
+    {
+      "category": "Taittiriyopanishad",
+      "records": 5
+    },
+    {
+      "category": "अनन्ताकाशस्य_त्रिस्तरसम्बन्धि_वेदविज्ञानम्",
+      "records": 4
+    },
+    {
+      "category": "वेदों_में_दूत_और_गुप्तचर_व्यवस्था",
+      "records": 4
+    },
+    {
+      "category": "वेदों_में_पर्यावरणीय_अध्ययन",
+      "records": 4
+    },
+    {
+      "category": "Ashtadhyayi_Panini_SCV_Vol_III",
+      "records": 4
+    },
+    {
+      "category": "जनसंख्या-वृद्धि_एवं_कन्या-भ्रूण-हत्या_वेद-विरुद्ध",
+      "records": 4
+    },
+    {
+      "category": "अथर्ववेद_में_विष_चिकित्सा",
+      "records": 4
+    },
+    {
+      "category": "Ved_Vedang_gp_43",
+      "records": 4
+    },
+    {
+      "category": "VB_11_05",
+      "records": 4
+    },
+    {
+      "category": "CONTRIBUTION_OF_THE_AITAREYA_ĀRANYAKA_TO_PHONETICS",
+      "records": 3
+    },
+    {
+      "category": "ved_vedang_gp_49",
+      "records": 3
+    },
+    {
+      "category": "vedas_and_sulbasutras_part1",
+      "records": 3
+    },
+    {
+      "category": "ved_vedang_gp_47",
+      "records": 3
+    },
+    {
+      "category": "ved_vedang_gp_22",
+      "records": 3
+    },
+    {
+      "category": "अथर्ववेदीया_कृषिस्तत्साधनं_वृष्टिश्च",
+      "records": 3
+    },
+    {
+      "category": "ved_vedang_gp_26",
+      "records": 3
+    },
+    {
+      "category": "Ved_mein_samajik_samrasta",
+      "records": 3
+    },
+    {
+      "category": "PHYSIOLOGY_OF_HEMOPOIETIC_SYSTEM_IN_AYURVEDA",
+      "records": 3
+    },
+    {
+      "category": "Pushpa_Sutra_Samaveda_Vol_I",
+      "records": 3
+    },
+    {
+      "category": "Vedo_me_Vidhivyavastha",
+      "records": 3
+    },
+    {
+      "category": "औषधि_विज्ञान_में_ध्वनि_की_उपयोगिता",
+      "records": 3
+    },
+    {
+      "category": "वेदों_में_पर्यावरण_संरक्षण",
+      "records": 2
+    },
+    {
+      "category": "ved_vedang_gp_30",
+      "records": 2
+    },
+    {
+      "category": "VB_10_07",
+      "records": 2
+    },
+    {
+      "category": "वेदों_में_मानस-चिकित्सा",
+      "records": 2
+    },
+    {
+      "category": "Presentation_Ayurveda",
+      "records": 2
+    },
+    {
+      "category": "SROTAS_IN_VEDAS",
+      "records": 2
+    },
+    {
+      "category": "Ved_Vedang_gp_03",
+      "records": 2
+    },
+    {
+      "category": "VB_06_13",
+      "records": 2
+    },
+    {
+      "category": "ved_vedang_gp_19",
+      "records": 2
+    },
+    {
+      "category": "ved_vedang_gp_36",
+      "records": 2
+    },
+    {
+      "category": "Chandogyopanishad",
+      "records": 2
+    },
+    {
+      "category": "प्राचीन_भारतीय_गणित",
+      "records": 2
+    },
+    {
+      "category": "VB_09_09",
+      "records": 2
+    },
+    {
+      "category": "वेदों_में_गणितीय_संक्रियायें",
+      "records": 2
+    },
+    {
+      "category": "VB_08_02",
+      "records": 2
+    },
+    {
+      "category": "ved_vedang_gp_15",
+      "records": 1
+    },
+    {
+      "category": "sikh-scriptures",
+      "records": 1
+    },
+    {
+      "category": "Ved_Vedang_gp_06",
+      "records": 1
+    },
+    {
+      "category": "ved_vedang_gp_10",
+      "records": 1
+    },
+    {
+      "category": "शतपथ_ब्राह्मण_का_ध्वनि-विषयक_वैशिष्ट्य",
+      "records": 1
+    },
+    {
+      "category": "ved_vedang_gp_42",
+      "records": 1
+    },
+    {
+      "category": "VB_05_07",
+      "records": 1
+    },
+    {
+      "category": "वेदों_में_योग_विज्ञान",
+      "records": 1
+    },
+    {
+      "category": "VB_06_11",
+      "records": 1
+    },
+    {
+      "category": "वेदेषु_विमानशास्त्रम्_अन्तरिक्षयात्रा_च",
+      "records": 1
+    },
+    {
+      "category": "Vedic_Rishikayen",
+      "records": 1
+    },
+    {
+      "category": "VB_06_14",
+      "records": 1
+    },
+    {
+      "category": "वैदिक_वाङ्गमय_में_यज्ञ_एवं_पर्यावरण",
+      "records": 1
+    },
+    {
+      "category": "अथर्ववेदीय_आदिसूक्त_पर_आयुर्वेदिक_दृष्टि",
+      "records": 1
+    },
+    {
+      "category": "buddhist-scriptures",
+      "records": 1
+    },
+    {
+      "category": "ved_vedang_gp_33",
+      "records": 1
+    },
+    {
+      "category": "वेद_की_त्रिसप्त_स्थापना_सतत_स्थायित्व_का_सिद्धान्त",
+      "records": 1
+    },
+    {
+      "category": "vedas_and_sulbasutras_part2",
+      "records": 1
+    },
+    {
+      "category": "ved_vedang_gp_08",
+      "records": 1
+    },
+    {
+      "category": "वैदिक_यज्ञ_एवं_यज्ञ_की_वैज्ञानिकता",
+      "records": 1
+    },
+    {
+      "category": "अर्थववेद_में_कृषिविज्ञान",
+      "records": 1
+    },
+    {
+      "category": "Ashtadhyayi_Panini_SCV_Vol_I",
+      "records": 1
+    },
+    {
+      "category": "Report-on-Veda-ek-samagra-drishti-with-images",
+      "records": 1
+    },
+    {
+      "category": "Vartikas_Prof_Bhagyalata_Pataskar",
+      "records": 1
+    },
+    {
+      "category": "ved_vedang_gp_35",
+      "records": 1
+    },
+    {
+      "category": "Sruti_Dharmadhikari",
+      "records": 1
+    },
+    {
+      "category": "VB_10_12",
+      "records": 1
+    },
+    {
+      "category": "Ved_Vedang_gp_07",
+      "records": 1
+    },
+    {
+      "category": "Ved_Vedang_gp_05",
+      "records": 1
+    },
+    {
+      "category": "ved_vedang_gp_28",
+      "records": 1
+    }
+  ],
+  "unique_sanskrit_tokens": 654578,
+  "frequent_tokens": [
+    {
+      "token": "च",
+      "count": 61220
+    },
+    {
+      "token": "न",
+      "count": 25127
+    },
+    {
+      "token": "स",
+      "count": 17145
+    },
+    {
+      "token": "तु",
+      "count": 15443
+    },
+    {
+      "token": "ते",
+      "count": 10549
+    },
+    {
+      "token": "हि",
+      "count": 10363
+    },
+    {
+      "token": "तथा",
+      "count": 8701
+    },
+    {
+      "token": "वा",
+      "count": 8487
+    },
+    {
+      "token": "वै",
+      "count": 7776
+    },
+    {
+      "token": "उवाच",
+      "count": 7049
+    },
+    {
+      "token": "मे",
+      "count": 6610
+    },
+    {
+      "token": "यथा",
+      "count": 5716
+    },
+    {
+      "token": "तं",
+      "count": 5612
+    },
+    {
+      "token": "ततः",
+      "count": 5582
+    },
+    {
+      "token": "तत्र",
+      "count": 5542
+    },
+    {
+      "token": "चैव",
+      "count": 5048
+    },
+    {
+      "token": "तस्य",
+      "count": 5011
+    },
+    {
+      "token": "ततो",
+      "count": 4722
+    },
+    {
+      "token": "सा",
+      "count": 4603
+    },
+    {
+      "token": "तदा",
+      "count": 4387
+    },
+    {
+      "token": "सर्वे",
+      "count": 4366
+    },
+    {
+      "token": "दृष्ट्वा",
+      "count": 4274
+    },
+    {
+      "token": "त्वं",
+      "count": 3994
+    },
+    {
+      "token": "पुनः",
+      "count": 3988
+    },
+    {
+      "token": "ये",
+      "count": 3749
+    },
+    {
+      "token": "मम",
+      "count": 3552
+    },
+    {
+      "token": "कृत्वा",
+      "count": 3359
+    },
+    {
+      "token": "सह",
+      "count": 3306
+    },
+    {
+      "token": "किं",
+      "count": 3181
+    },
+    {
+      "token": "राजा",
+      "count": 3161
+    },
+    {
+      "token": "एवं",
+      "count": 3138
+    },
+    {
+      "token": "इति",
+      "count": 3122
+    },
+    {
+      "token": "मया",
+      "count": 3094
+    },
+    {
+      "token": "राजन्",
+      "count": 3055
+    },
+    {
+      "token": "यो",
+      "count": 2883
+    },
+    {
+      "token": "तव",
+      "count": 2757
+    },
+    {
+      "token": "यः",
+      "count": 2522
+    },
+    {
+      "token": "सदा",
+      "count": 2516
+    },
+    {
+      "token": "तेन",
+      "count": 2494
+    },
+    {
+      "token": "श्रुत्वा",
+      "count": 2484
+    },
+    {
+      "token": "कथं",
+      "count": 2440
+    },
+    {
+      "token": "मां",
+      "count": 2432
+    },
+    {
+      "token": "यत्र",
+      "count": 2426
+    },
+    {
+      "token": "एव",
+      "count": 2399
+    },
+    {
+      "token": "सर्वं",
+      "count": 2384
+    },
+    {
+      "token": "यदि",
+      "count": 2356
+    },
+    {
+      "token": "भवेत्",
+      "count": 2339
+    },
+    {
+      "token": "भारत",
+      "count": 2226
+    },
+    {
+      "token": "तत्",
+      "count": 2209
+    },
+    {
+      "token": "नाम",
+      "count": 2200
+    }
+  ],
+  "outputs": {
+    "Markdown report": "C:\\Users\\Dell\\Documents\\Vāgartha AI project\\reports\\eda_report.md",
+    "JSON report": "C:\\Users\\Dell\\Documents\\Vāgartha AI project\\reports\\eda_report.json",
+    "Interactive dashboard": "C:\\Users\\Dell\\Documents\\Vāgartha AI project\\reports\\eda_dashboard.html"
+  }
+}

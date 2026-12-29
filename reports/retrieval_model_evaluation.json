@@ -1,0 +1,1945 @@
+{
+  "cutoff": 5,
+  "candidate_record_ids": [
+    198429,
+    204010,
+    142513,
+    11706,
+    80022,
+    120959,
+    209543,
+    131059,
+    37714,
+    44846,
+    110020,
+    158955
+  ],
+  "query_count": 12,
+  "models": [
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "embedding_dimension": 384,
+      "candidate_record_count": 12,
+      "candidate_passage_count": 48,
+      "overall": {
+        "hit_at_1": 1.0,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "by_language": {
+        "en": {
+          "hit_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "sa": {
+          "hit_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        }
+      },
+      "queries": [
+        {
+          "query_id": "en-faith-knowledge-peace",
+          "language": "en",
+          "text": "How do faith and control of the senses help someone attain spiritual knowledge and peace?",
+          "relevant_record_ids": [
+            198429
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.873058,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.851605,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.838135,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.837433,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.829671,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            }
+          ]
+        },
+        {
+          "query_id": "en-kingless-country",
+          "language": "en",
+          "text": "What happens to a country's public life when it has no king?",
+          "relevant_record_ids": [
+            204010
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.841172,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 131059,
+              "source": "upa-purana/srimad-devibhagavatam",
+              "similarity": 0.830484,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.817304,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.807675,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.807536,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            }
+          ]
+        },
+        {
+          "query_id": "en-ascetic-diets",
+          "language": "en",
+          "text": "Which austerities involve fasting or living on air and fruit?",
+          "relevant_record_ids": [
+            142513
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.82198,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.79685,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.789158,
+              "matched_field": "explanation",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 37714,
+              "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-iii/cikitsha-sithana",
+              "similarity": 0.783303,
+              "matched_field": "explanation",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.779132,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            }
+          ]
+        },
+        {
+          "query_id": "en-shiva-devotee-anger",
+          "language": "en",
+          "text": "Which Shiva devotee is advised to restrain his anger?",
+          "relevant_record_ids": [
+            11706
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.874506,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.808071,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.807333,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.802109,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.80132,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            }
+          ]
+        },
+        {
+          "query_id": "en-knower-brahman",
+          "language": "en",
+          "text": "What does the passage say about whether the knower is distinct from Brahman?",
+          "relevant_record_ids": [
+            80022
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.865102,
+              "matched_field": "explanation",
+              "matched_chunk": 3
+            },
+            {
+              "record_id": 110020,
+              "source": "puranas-18-puranas-mahapurana/linga-mahapurana",
+              "similarity": 0.814835,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.80988,
+              "matched_field": "explanation",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.800542,
+              "matched_field": "explanation",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.796435,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            }
+          ]
+        },
+        {
+          "query_id": "en-purifying-sight",
+          "language": "en",
+          "text": "How can seeing a revered visitor make the speaker feel purified?",
+          "relevant_record_ids": [
+            120959
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.906074,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.84751,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.846693,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.844225,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.833258,
+              "matched_field": "explanation",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "en-valis-pursuit",
+          "language": "en",
+          "text": "Where did Sugriva seek refuge while being pursued by Vali, and who advised him?",
+          "relevant_record_ids": [
+            209543
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.841897,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.781408,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 131059,
+              "source": "upa-purana/srimad-devibhagavatam",
+              "similarity": 0.778539,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.775986,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.770115,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            }
+          ]
+        },
+        {
+          "query_id": "sa-faith-knowledge",
+          "language": "sa",
+          "text": "श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः",
+          "relevant_record_ids": [
+            198429
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.913717,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.875881,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.874122,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.859407,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 110020,
+              "source": "puranas-18-puranas-mahapurana/linga-mahapurana",
+              "similarity": 0.857033,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "sa-restrain-anger",
+          "language": "sa",
+          "text": "न क्रोधं कर्तुमर्हसि बलिपुत्रोऽसि",
+          "relevant_record_ids": [
+            11706
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.880555,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.845595,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.839434,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.836761,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.831787,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "sa-ascetic-austerities",
+          "language": "sa",
+          "text": "कश्चित्तपस्वी विप्रश्च निराहारी",
+          "relevant_record_ids": [
+            142513
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.896934,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.85779,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.849518,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 131059,
+              "source": "upa-purana/srimad-devibhagavatam",
+              "similarity": 0.847177,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.842262,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "sa-purifying-sight",
+          "language": "sa",
+          "text": "त्वदालोकनमात्रेण पवित्रोऽस्मि",
+          "relevant_record_ids": [
+            120959
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.882403,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.848698,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.84037,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.832525,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.82631,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "sa-knower-brahman",
+          "language": "sa",
+          "text": "ज्ञातुरन्यस्य चाभावाद्यो वेदेत्युच्यते कथम्",
+          "relevant_record_ids": [
+            80022
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.914524,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.851288,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.849872,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.84748,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.847405,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "sentence-transformers/LaBSE",
+      "embedding_dimension": 768,
+      "candidate_record_count": 12,
+      "candidate_passage_count": 80,
+      "overall": {
+        "hit_at_1": 0.9167,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.9583,
+        "ndcg_at_5": 0.9692
+      },
+      "by_language": {
+        "en": {
+          "hit_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "sa": {
+          "hit_at_1": 0.8,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.9,
+          "ndcg_at_5": 0.9262
+        }
+      },
+      "queries": [
+        {
+          "query_id": "en-faith-knowledge-peace",
+          "language": "en",
+          "text": "How do faith and control of the senses help someone attain spiritual knowledge and peace?",
+          "relevant_record_ids": [
+            198429
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.400328,
+              "matched_field": "explanation",
+              "matched_chunk": 3
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.269321,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.254722,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.250005,
+              "matched_field": "explanation",
+              "matched_chunk": 5
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.222123,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            }
+          ]
+        },
+        {
+          "query_id": "en-kingless-country",
+          "language": "en",
+          "text": "What happens to a country's public life when it has no king?",
+          "relevant_record_ids": [
+            204010
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.25226,
+              "matched_field": "explanation",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.229677,
+              "matched_field": "explanation",
+              "matched_chunk": 5
+            },
+            {
+              "record_id": 131059,
+              "source": "upa-purana/srimad-devibhagavatam",
+              "similarity": 0.187161,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.181234,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.173283,
+              "matched_field": "explanation",
+              "matched_chunk": 5
+            }
+          ]
+        },
+        {
+          "query_id": "en-ascetic-diets",
+          "language": "en",
+          "text": "Which austerities involve fasting or living on air and fruit?",
+          "relevant_record_ids": [
+            142513
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.331299,
+              "matched_field": "explanation",
+              "matched_chunk": 3
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.195954,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 37714,
+              "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-iii/cikitsha-sithana",
+              "similarity": 0.191594,
+              "matched_field": "explanation",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.176768,
+              "matched_field": "explanation",
+              "matched_chunk": 3
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.150645,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            }
+          ]
+        },
+        {
+          "query_id": "en-shiva-devotee-anger",
+          "language": "en",
+          "text": "Which Shiva devotee is advised to restrain his anger?",
+          "relevant_record_ids": [
+            11706
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.398067,
+              "matched_field": "explanation",
+              "matched_chunk": 4
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.328903,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.298223,
+              "matched_field": "explanation",
+              "matched_chunk": 5
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.290303,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 37714,
+              "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-iii/cikitsha-sithana",
+              "similarity": 0.289579,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            }
+          ]
+        },
+        {
+          "query_id": "en-knower-brahman",
+          "language": "en",
+          "text": "What does the passage say about whether the knower is distinct from Brahman?",
+          "relevant_record_ids": [
+            80022
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.419377,
+              "matched_field": "explanation",
+              "matched_chunk": 6
+            },
+            {
+              "record_id": 110020,
+              "source": "puranas-18-puranas-mahapurana/linga-mahapurana",
+              "similarity": 0.278663,
+              "matched_field": "explanation",
+              "matched_chunk": 3
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.257601,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.256619,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.253015,
+              "matched_field": "explanation",
+              "matched_chunk": 4
+            }
+          ]
+        },
+        {
+          "query_id": "en-purifying-sight",
+          "language": "en",
+          "text": "How can seeing a revered visitor make the speaker feel purified?",
+          "relevant_record_ids": [
+            120959
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.316643,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.210004,
+              "matched_field": "explanation",
+              "matched_chunk": 4
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.208709,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.194265,
+              "matched_field": "explanation",
+              "matched_chunk": 2
+            },
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.174332,
+              "matched_field": "explanation",
+              "matched_chunk": 4
+            }
+          ]
+        },
+        {
+          "query_id": "en-valis-pursuit",
+          "language": "en",
+          "text": "Where did Sugriva seek refuge while being pursued by Vali, and who advised him?",
+          "relevant_record_ids": [
+            209543
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.285412,
+              "matched_field": "explanation",
+              "matched_chunk": 3
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.149416,
+              "matched_field": "explanation",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.128634,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.121155,
+              "matched_field": "explanation",
+              "matched_chunk": 3
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.106814,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            }
+          ]
+        },
+        {
+          "query_id": "sa-faith-knowledge",
+          "language": "sa",
+          "text": "श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः",
+          "relevant_record_ids": [
+            198429
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.847871,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.452106,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.422476,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.344048,
+              "matched_field": "explanation",
+              "matched_chunk": 1
+            },
+            {
+              "record_id": 110020,
+              "source": "puranas-18-puranas-mahapurana/linga-mahapurana",
+              "similarity": 0.340636,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "sa-restrain-anger",
+          "language": "sa",
+          "text": "न क्रोधं कर्तुमर्हसि बलिपुत्रोऽसि",
+          "relevant_record_ids": [
+            11706
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.44118,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.276674,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.228897,
+              "matched_field": "explanation",
+              "matched_chunk": 5
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.222679,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.221562,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "sa-ascetic-austerities",
+          "language": "sa",
+          "text": "कश्चित्तपस्वी विप्रश्च निराहारी",
+          "relevant_record_ids": [
+            142513
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.558086,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.360548,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.285517,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.274616,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 110020,
+              "source": "puranas-18-puranas-mahapurana/linga-mahapurana",
+              "similarity": 0.237352,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "sa-purifying-sight",
+          "language": "sa",
+          "text": "त्वदालोकनमात्रेण पवित्रोऽस्मि",
+          "relevant_record_ids": [
+            120959
+          ],
+          "metrics": {
+            "hit_at_1": 0.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 0.5,
+            "ndcg_at_5": 0.6309297535714575
+          },
+          "ranked_results": [
+            {
+              "record_id": 37714,
+              "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-iii/cikitsha-sithana",
+              "similarity": 0.342845,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.294473,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.269365,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.260686,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.246969,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "sa-knower-brahman",
+          "language": "sa",
+          "text": "ज्ञातुरन्यस्य चाभावाद्यो वेदेत्युच्यते कथम्",
+          "relevant_record_ids": [
+            80022
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.546701,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.39146,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.260511,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.259068,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 37714,
+              "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-iii/cikitsha-sithana",
+              "similarity": 0.254502,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "embedding_dimension": 384,
+      "candidate_record_count": 12,
+      "candidate_passage_count": 162,
+      "overall": {
+        "hit_at_1": 0.8333,
+        "recall_at_5": 0.9167,
+        "mrr_at_5": 0.8542,
+        "ndcg_at_5": 0.8692
+      },
+      "by_language": {
+        "en": {
+          "hit_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "sa": {
+          "hit_at_1": 0.6,
+          "recall_at_5": 0.8,
+          "mrr_at_5": 0.65,
+          "ndcg_at_5": 0.6861
+        }
+      },
+      "queries": [
+        {
+          "query_id": "en-faith-knowledge-peace",
+          "language": "en",
+          "text": "How do faith and control of the senses help someone attain spiritual knowledge and peace?",
+          "relevant_record_ids": [
+            198429
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.672214,
+              "matched_field": "explanation",
+              "matched_chunk": 7
+            },
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.52168,
+              "matched_field": "explanation",
+              "matched_chunk": 10
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.488631,
+              "matched_field": "explanation",
+              "matched_chunk": 6
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.479211,
+              "matched_field": "explanation",
+              "matched_chunk": 15
+            },
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.433943,
+              "matched_field": "explanation",
+              "matched_chunk": 11
+            }
+          ]
+        },
+        {
+          "query_id": "en-kingless-country",
+          "language": "en",
+          "text": "What happens to a country's public life when it has no king?",
+          "relevant_record_ids": [
+            204010
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.526733,
+              "matched_field": "explanation",
+              "matched_chunk": 5
+            },
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.381918,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.3235,
+              "matched_field": "explanation",
+              "matched_chunk": 7
+            },
+            {
+              "record_id": 131059,
+              "source": "upa-purana/srimad-devibhagavatam",
+              "similarity": 0.316088,
+              "matched_field": "explanation",
+              "matched_chunk": 5
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.299698,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "en-ascetic-diets",
+          "language": "en",
+          "text": "Which austerities involve fasting or living on air and fruit?",
+          "relevant_record_ids": [
+            142513
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.40707,
+              "matched_field": "explanation",
+              "matched_chunk": 9
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.289082,
+              "matched_field": "explanation",
+              "matched_chunk": 12
+            },
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.271609,
+              "matched_field": "explanation",
+              "matched_chunk": 13
+            },
+            {
+              "record_id": 37714,
+              "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-iii/cikitsha-sithana",
+              "similarity": 0.237224,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.224645,
+              "matched_field": "explanation",
+              "matched_chunk": 6
+            }
+          ]
+        },
+        {
+          "query_id": "en-shiva-devotee-anger",
+          "language": "en",
+          "text": "Which Shiva devotee is advised to restrain his anger?",
+          "relevant_record_ids": [
+            11706
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.782169,
+              "matched_field": "explanation",
+              "matched_chunk": 7
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.600615,
+              "matched_field": "explanation",
+              "matched_chunk": 8
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.548334,
+              "matched_field": "explanation",
+              "matched_chunk": 9
+            },
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.54245,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 131059,
+              "source": "upa-purana/srimad-devibhagavatam",
+              "similarity": 0.514394,
+              "matched_field": "explanation",
+              "matched_chunk": 6
+            }
+          ]
+        },
+        {
+          "query_id": "en-knower-brahman",
+          "language": "en",
+          "text": "What does the passage say about whether the knower is distinct from Brahman?",
+          "relevant_record_ids": [
+            80022
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.769734,
+              "matched_field": "explanation",
+              "matched_chunk": 13
+            },
+            {
+              "record_id": 110020,
+              "source": "puranas-18-puranas-mahapurana/linga-mahapurana",
+              "similarity": 0.553444,
+              "matched_field": "explanation",
+              "matched_chunk": 4
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.544357,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.529581,
+              "matched_field": "explanation",
+              "matched_chunk": 3
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.506011,
+              "matched_field": "explanation",
+              "matched_chunk": 5
+            }
+          ]
+        },
+        {
+          "query_id": "en-purifying-sight",
+          "language": "en",
+          "text": "How can seeing a revered visitor make the speaker feel purified?",
+          "relevant_record_ids": [
+            120959
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.659953,
+              "matched_field": "explanation",
+              "matched_chunk": 10
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.4139,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.409632,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.409043,
+              "matched_field": "explanation",
+              "matched_chunk": 6
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.408539,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "en-valis-pursuit",
+          "language": "en",
+          "text": "Where did Sugriva seek refuge while being pursued by Vali, and who advised him?",
+          "relevant_record_ids": [
+            209543
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.788478,
+              "matched_field": "explanation",
+              "matched_chunk": 9
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.526826,
+              "matched_field": "explanation",
+              "matched_chunk": 7
+            },
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.447989,
+              "matched_field": "explanation",
+              "matched_chunk": 4
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.430317,
+              "matched_field": "explanation",
+              "matched_chunk": 6
+            },
+            {
+              "record_id": 37714,
+              "source": "upaveda/ayurveda/astanga-hrdayam-by-vagbhata-iii/cikitsha-sithana",
+              "similarity": 0.364947,
+              "matched_field": "explanation",
+              "matched_chunk": 4
+            }
+          ]
+        },
+        {
+          "query_id": "sa-faith-knowledge",
+          "language": "sa",
+          "text": "श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः",
+          "relevant_record_ids": [
+            198429
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.675509,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.610035,
+              "matched_field": "explanation",
+              "matched_chunk": 6
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.484276,
+              "matched_field": "explanation",
+              "matched_chunk": 4
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.443165,
+              "matched_field": "explanation",
+              "matched_chunk": 8
+            },
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.435728,
+              "matched_field": "explanation",
+              "matched_chunk": 13
+            }
+          ]
+        },
+        {
+          "query_id": "sa-restrain-anger",
+          "language": "sa",
+          "text": "न क्रोधं कर्तुमर्हसि बलिपुत्रोऽसि",
+          "relevant_record_ids": [
+            11706
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.849085,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.691835,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.656466,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.593588,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.566995,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "sa-ascetic-austerities",
+          "language": "sa",
+          "text": "कश्चित्तपस्वी विप्रश्च निराहारी",
+          "relevant_record_ids": [
+            142513
+          ],
+          "metrics": {
+            "hit_at_1": 0.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 0.25,
+            "ndcg_at_5": 0.43067655807339306
+          },
+          "ranked_results": [
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.57057,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.553397,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 110020,
+              "source": "puranas-18-puranas-mahapurana/linga-mahapurana",
+              "similarity": 0.540953,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 142513,
+              "source": "puranas-18-puranas-mahapurana/brahmavaivarta-purana",
+              "similarity": 0.524151,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.484676,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "sa-purifying-sight",
+          "language": "sa",
+          "text": "त्वदालोकनमात्रेण पवित्रोऽस्मि",
+          "relevant_record_ids": [
+            120959
+          ],
+          "metrics": {
+            "hit_at_1": 0.0,
+            "recall_at_5": 0.0,
+            "mrr_at_5": 0.0,
+            "ndcg_at_5": 0.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.808876,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.726368,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 44846,
+              "source": "mahabharata",
+              "similarity": 0.707944,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 204010,
+              "source": "valmiki-ramayana",
+              "similarity": 0.707585,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 11706,
+              "source": "puranas-18-puranas-mahapurana/siva-mahapurana",
+              "similarity": 0.689433,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            }
+          ]
+        },
+        {
+          "query_id": "sa-knower-brahman",
+          "language": "sa",
+          "text": "ज्ञातुरन्यस्य चाभावाद्यो वेदेत्युच्यते कथम्",
+          "relevant_record_ids": [
+            80022
+          ],
+          "metrics": {
+            "hit_at_1": 1.0,
+            "recall_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0
+          },
+          "ranked_results": [
+            {
+              "record_id": 80022,
+              "source": "Taittiriya_Aranyakam_II",
+              "similarity": 0.737769,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 198429,
+              "source": "bhagwadgita",
+              "similarity": 0.645958,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 209543,
+              "source": "valmiki-ramayana",
+              "similarity": 0.540774,
+              "matched_field": "shloka",
+              "matched_chunk": 0
+            },
+            {
+              "record_id": 120959,
+              "source": "puranas-18-puranas-mahapurana/garud-puran/garuda-vol-2",
+              "similarity": 0.530915,
+              "matched_field": "explanation",
+              "matched_chunk": 11
+            },
+            {
+              "record_id": 158955,
+              "source": "other-literature/kavya/kiratarjuniyam-by-bharavi",
+              "similarity": 0.500329,
+              "matched_field": "explanation",
+              "matched_chunk": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataset": "sarvamai/vagartha",
+  "split": "train",
+  "test_set": "evaluation/retrieval_test_set.yaml",
+  "manual_review_note": "The candidate records were inspected in the Vāgartha train split. Queries were written from the reviewed verse/explanation content; relevant_record_ids are manually judged against this deliberately small candidate pool. English queries test paraphrase-style matching. Sanskrit queries are exact or near-exact verse lookups and do not establish free-form Sanskrit semantic competence.",
+  "configured_model": "intfloat/multilingual-e5-small"
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vagartha-ai"
+version = "0.1.0"
+description = "Vāgartha literature exploration, semantic retrieval, and RAG assistant"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "datasets>=3.0,<5.0",
+    "huggingface-hub>=0.25,<2.0",
+    "PyYAML>=6.0,<7.0",
+    "plotly>=5.20,<7.0",
+    "streamlit>=1.50,<2.0",
+    "scikit-learn>=1.4,<2.0",
+    "sentence-transformers>=3.0,<6.0",
+    "faiss-cpu>=1.12,<2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
